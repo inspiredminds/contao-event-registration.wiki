@@ -1,8 +1,10 @@
 ### English manual
 
-General structure
+[Flowchart](flowchart.md)
 
 - [Installing](installing.md)
+- [Create Events](events.md)
+  -[User defined number of participants](own_amount.md)
 - [Frontend Modules](frontend_modules.md)
   - [Event Calendar](event_calendar.md)
   - [Event Registration Form](event_registration_form.md)
@@ -19,8 +21,12 @@ General structure
 
 ### Deutsches Handbuch
 
+[Ablauf](flowchart.md)
+
 - [Installation](installation.md)
-- [Frontend Module](frontend_module.md)
+- [Events anlegen](events_anlegen.md)
+  - [Teilnehmerzahl ändern](eigene_teilnehmerzahl.md)
+- [Frontend Module](front_module.md)
   - [Event Kalender](event_kalender.md)
   - [Event Registrierungsformular](event_registrierungsformular.md)
   - [Event Registrierungsbestätigung](event_registrierungsbestaetigung.md)
