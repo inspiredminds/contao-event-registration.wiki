@@ -4,7 +4,7 @@
 
 - [Installing](installing.md)
 - [Create Events](events.md)
-  -[User defined number of participants](own_amount.md)
+  - [User defined number of participants](own_amount.md)
 - [Frontend Modules](frontend_modules.md)
   - [Event Calendar](event_calendar.md)
   - [Event Registration Form](event_registration_form.md)
