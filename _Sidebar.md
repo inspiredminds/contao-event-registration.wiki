@@ -12,6 +12,9 @@ General structure
 - [Multiple registrations](multi_registrations.md)
   - [Event registration calendar](event_registration_calendar.md)
   - [Member Event registrations](member_event_registrations.md)
+- [Template variables](template_variables.md)
+- [Simple Tokens](simple_tokens.md)
+- [Multiple Languages](multiple_languages.md)
 
 
 ### Deutsches Handbuch
