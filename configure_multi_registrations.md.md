@@ -1,4 +1,4 @@
-# Configure Multi registrations
+# Multiple registrations
 
 You can also allow visitors to register for multiple events at once.
 
