@@ -26,7 +26,7 @@ General structure
   - [Event Registrierungsbestätigung](event_registrierungsbestaetigung.md)
   - [Event Registrierungsstornierung](event_registierungsstornierung.md)
   - [Event Registrierungsliste](event_registrierungsliste.md)
-- [Mehrfachregistrierung einrichten](mehrfachregistrierung_einrichten.md)
+- [Mehrfachregistrierung von Events](mehrfachregistrierung_von_events.md)
   - [Event Registrierungskalender](event_registrierungskalender.md)
   - [Mitglieder Event Registrierungen](mitglieder_event_registrierungen.md)
 - [Template Variablen](template_variablen.md)
