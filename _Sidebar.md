@@ -15,7 +15,7 @@ General structure
 - [Template Variables](template_variables.md)
 - [Simple Tokens](simple_tokens.md)
 - [Multiple Languages](multiple_languages.md)
-
+- [Displaying and Exporting Registrations](display_export_registrations.md)
 
 ### Deutsches Handbuch
 
@@ -32,3 +32,4 @@ General structure
 - [Template Variablen](template_variablen.md)
 - [Simple Tokens](simple_tokens_de.md)
 - [Mehrsprachigkeit](mehrsprachigkeit.md)
+- [Registrierungen anzeigen und exportieren](registrierungen_anzeigen_exportieren.md)
