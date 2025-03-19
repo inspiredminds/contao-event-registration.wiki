@@ -9,7 +9,7 @@ General structure
   - [Event registration confirmation](event_registration_confirmation.md)
   - [Event registration cancellation](event_registration_cancellation.md)
   - [Event registration list](event_registration_list.md)
-- [Multi registrations](configure_multi_registrations.md)
+- [Multiple registrations](multi_registrations.md)
   - [Event registration calendar](event_registration_calendar.md)
   - [Member Event registrations](member_event_registrations.md)
 
