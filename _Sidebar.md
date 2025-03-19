@@ -1,5 +1,7 @@
 **English manual**
 
+General structure
+
 - Installing
 - Frontend modules
   - Event calendar
