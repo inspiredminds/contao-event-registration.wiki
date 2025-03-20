@@ -1,6 +1,6 @@
 ### English manual
 
-[Introduction](flowchart.md)
+[Introduction](introduction.md)
 
 - [Installing](installing.md)
 - [Create Events](events.md)
