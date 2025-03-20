@@ -1,6 +1,6 @@
 ### English manual
 
-[Flowchart](flowchart.md)
+[Introduction](flowchart.md)
 
 - [Installing](installing.md)
 - [Create Events](events.md)
@@ -21,7 +21,7 @@
 
 ### Deutsches Handbuch
 
-[Ablauf](flowchart.md)
+[Einführung](flowchart.md)
 
 - [Installation](installation.md)
 - [Events anlegen](events_anlegen.md)
