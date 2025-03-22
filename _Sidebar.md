@@ -22,8 +22,7 @@
 
 ### Deutsches Handbuch
 
-[Einführung](einfuehrung.md)
-
+- [Einführung](einfuehrung.md)
 - [Installation](installation.md)
 - [Events registrierbar machen](events_registrierbar_machen.md)
   - [Teilnehmerzahl ändern](event_registrierungsformular.md)
