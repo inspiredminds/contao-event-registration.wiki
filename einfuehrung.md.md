@@ -7,6 +7,10 @@ Dabei wird das Wissen vorausgesetzt, wie das Anlegen von Eventkalender und Event
 > [!NOTE]
 > In der vorliegenden deutschen Dokumentation wird darauf verzichtet, bei Personenbezeichnungen sowohl die männliche als auch die weibliche Form zu nennen. Die männliche Form gilt in allen Fällen, in denen dies nicht explizit ausgeschlossen wird, für beide Geschlechter.
 
+
+***
+
+
 ### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular:
 
 Bild folgt
