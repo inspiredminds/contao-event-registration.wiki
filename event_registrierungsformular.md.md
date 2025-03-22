@@ -32,7 +32,7 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 ### Registrierungsformular für Mehrfachregistrierung
 
-Für die Mehrfachregistrierung von Events benötigen sie ein in ihrem Registrierungsformular ein Feld vom Feldtyp `Ausgewählte Events`. Die im Event-Kalender per Checkboxen ausgewählten Events, werden dann an dieser Stelle des Registrierungsformular aufgelistet.
+Für die Mehrfachregistrierung von Events benötigen sie in ihrem Registrierungsformular ein Feld vom Feldtyp `Ausgewählte Events`. Die im Event-Kalender per Checkbox ausgewählten Events, werden dann an dieser Stelle des Registrierungsformular mit Datum und Uhrzeit aufgelistet.
 
 ![grafik](https://github.com/user-attachments/assets/62e57183-4c74-4f99-a8c6-69c2feb4c23c)
 
