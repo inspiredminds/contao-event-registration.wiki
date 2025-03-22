@@ -1,6 +1,6 @@
 # Notifications and Simple Tokens
 
-Notifications are delivered via the [terminal42/contao-notification_center extension](https://github.com/terminal42/contao-notification_center).
+The [terminal42/contao-notification_center extension](https://github.com/terminal42/contao-notification_center) is required to send notifications.
 
 ## Simple Tokens
 
