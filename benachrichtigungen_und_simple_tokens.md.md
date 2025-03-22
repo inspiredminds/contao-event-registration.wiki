@@ -1,6 +1,6 @@
 # Benachrichtigungen und Simple Tokens
 
-Um Benachrichtigungen zu versenden wird die [terminal42/contao-notification_center Erweiterung](https://github.com/terminal42/contao-notification_center) benötigt.
+Um Benachrichtigungen zu versenden wird die Erweiterung [terminal42/contao-notification_center](https://github.com/terminal42/contao-notification_center) benötigt.
 
 ## Simple Tokens
 
