@@ -16,10 +16,9 @@
   - [Event Registration Form Multiple](event_registration_form_multiple.md)
   - [Member Event Registrations](member_event_registrations.md)
 - [Template Variables](template_variables.md)
-- [Simple Tokens](simple_tokens.md)
+- [Notifications and Simple Tokens](simple_tokens.md)
 - [Multiple Languages](multiple_languages.md)
 - [Displaying and Exporting Registrations](display_export_registrations.md)
-- [Notifications](notifications.md)
 - [Nodes](nodes.md)
 
 ### Deutsches Handbuch
