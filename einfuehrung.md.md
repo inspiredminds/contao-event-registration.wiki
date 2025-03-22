@@ -4,6 +4,8 @@ In dieser Dokumentation wird am Beispiel einer fiktiven Yogaschule die Registrie
 
 Dabei wird das Wissen vorausgesetzt, wie das Anlegen von Eventkalender und Events in Contao funktioniert. Eine sehr gute Informationsquelle hierzu bietet das [Contao-Handbuch](https://docs.contao.org/manual/de/).
 
+**Hinweis:** In der vorliegenden deutschen Dokumentation wird darauf verzichtet, bei Personenbezeichnungen sowohl die männliche als auch die weibliche Form zu nennen. Die männliche Form gilt in allen Fällen, in denen dies nicht explizit ausgeschlossen wird, für beide Geschlechter.
+
 ## Beispiele
 
 ### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular:
