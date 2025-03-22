@@ -10,13 +10,13 @@ Dabei wird das Wissen vorausgesetzt, wie das Anlegen von Eventkalender und Event
 
 ***
 
-## Screenshots
+### Screenshots
 
-### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular:
+#### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular:
 
 Bild folgt
 
-### Veranstaltungskalender für die Anmeldung mehrerer Veranstaltungen und Anmeldeformular:
+#### Veranstaltungskalender für die Anmeldung mehrerer Veranstaltungen und Anmeldeformular:
 
 ![Registrierungskalender mit Registrierungsformular](https://github.com/user-attachments/assets/8c070f0c-09b0-4f5d-8821-cf0af7f03657)
 
