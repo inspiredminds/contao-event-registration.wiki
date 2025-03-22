@@ -4,7 +4,7 @@ Erstellen sie im Contao Formulargenerator ein Registrierungsformular nach ihren 
 
 Je nachdem ob sie einzelne Events registrierbar machen oder Mehrfachregistrierungen anbieten, unterscheiden sich die Formulare in den Formularfeldern.
 
-## Unterschiede
+## Unterschiede der Formulare
 
 **Registrierungsformular für einzelne Event-Registrierungen:** Wählt ein Teilnehmer ein Event aus dem Event-Kalender aus UND dieses Event ist registrierbar (buchbar), wird das Registrierungsformular angezeigt. Bei nicht registrierbaren Events bleibt das Registriergsformular verborgen.
 Bei einer Registrierung wird von einem Teilnehmer ausgegangen. Der Teilnehmer kann aber die Teilnehmeranzahl überschreiben, wenn ein Feld mit dem Feldnamen `amount` in dem Formular vorhanden ist.
@@ -17,12 +17,12 @@ Bei einer Registrierung wird von einem Teilnehmer ausgegangen. Der Teilnehmer ka
 
 ![Registrierungsformular für einzelne Registrierungen](https://github.com/user-attachments/assets/bbce7b7f-debf-4ee3-a93e-7b79af32ae8f)
 
-### Feld für eine benutzerdefinierte Teilnehmerzahl (Optional)
+### Feld für eine benutzerdefinierte Teilnehmerzahl (optional)
 
 Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch auch möglich, dem Teilnehmer, der sich für eine Veranstaltung anmeldet, die Anzahl der Personen für diese Anmeldung selbst zu überlassen. Fügen sie dazu ein neues Textfeld (vorzugsweise mit numerischer Validierung) mit dem Feldnamen `amount` in das Formular ein. Dadurch wird die Standardanzahl überschrieben und die Gesamtzahl der Anmeldungen erhöht sich ebenfalls um diesen Betrag.
 
 > [!NOTE]
-> Die Möglichkeit durch den Teilnehmer "benutzerdefinierte Teilnehmerzahlen" anzugeben, ist ausschließlich in Registrierungsformularen für einzelne Event- Registrierungen nutzbar, da hier der Bezug zu dem Event klar gegeben ist.
+> Die Möglichkeit durch den Teilnehmer eine _benutzerdefinierte Teilnehmerzahl_ anzugeben, ist ausschließlich in Registrierungsformularen für einzelne Event-Registrierungen nutzbar, da hier der Bezug zu dem Event klar gegeben ist.
 
 ![Feld für benutzerdefinierte Teilnehmerzahl](https://github.com/user-attachments/assets/0999e973-aa31-478d-a8a4-b1476d3a99d2)
 
@@ -32,7 +32,7 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 ### Registrierungsformular für Mehrfachregistrierung
 
-Für die Mehrfachregistrierung von Events benötigen sie in ihrem Registrierungsformular ein Feld vom Feldtyp `Ausgewählte Events`. Die im Event-Kalender per Checkbox ausgewählten Events, werden dann an dieser Stelle des Registrierungsformular mit Datum und Uhrzeit aufgelistet.
+Für die Mehrfachregistrierung von Events benötigen sie in ihrem Registrierungsformular ein Feld vom Feldtyp `Ausgewählte Events`. Die im Event-Kalender per Checkbox ausgewählten Events, werden dann an dieser Stelle des Registrierungsformulars mit Datum und Uhrzeit aufgelistet.
 
 ![grafik](https://github.com/user-attachments/assets/62e57183-4c74-4f99-a8c6-69c2feb4c23c)
 
