@@ -1,6 +1,6 @@
 # Events anlegen
 
-Legen sie einen neuen Kalender für die Events an:
+Legen sie einen Kalender für registrierbare Events an:
 
 ![image](https://github.com/user-attachments/assets/5e744131-3571-4ab3-a4e4-024bf5a194d8)
 
