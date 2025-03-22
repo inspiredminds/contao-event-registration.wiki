@@ -3,7 +3,7 @@
 [Introduction](introduction.md)
 
 - [Installing](installing.md)
-- [Create Events](events.md)
+- [Making events registrable](events.md)
   - [Defined own number of participants](event_registration_form.md)
 - [Frontend Modules](frontend_modules.md)
   - [Event Calendar](event_calendar.md)
