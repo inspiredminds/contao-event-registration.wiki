@@ -6,7 +6,7 @@ Dabei wird das Wissen vorausgesetzt, wie das Anlegen von Eventkalender und Event
 
 ## Beispiele
 
-### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular
+### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular:
 
 Bild folgt
 
