@@ -1,12 +1,18 @@
 # Events anlegen
 
-Legen sie ein oder mehrere Events an
+Legen sie einen neuen Kalender für die Events an:
+
+![image](https://github.com/user-attachments/assets/5e744131-3571-4ab3-a4e4-024bf5a194d8)
+
+Legen sie ein oder mehrere Events an:
 
 ![events-de](https://github.com/user-attachments/assets/a7352ba2-4871-4041-bf3d-f3effaa20795)
 
 Befüllen sie die Felder in den verschiedenen Bereichen wie Titel und Autor, Datum und Zeit, Weiterleitungsziel usw. nach ihren Bedürfnissen.
 
-Im Abschnitt _Registrierung_ setzen sie den Haken bei **Registrierung erlauben**
+![image](https://github.com/user-attachments/assets/747e85b7-aa77-46ab-ab9f-97584cb115b0)
+
+Im Abschnitt _Registrierung_ setzen sie den Haken bei **Registrierung erlauben**:
 
 ![image](https://github.com/user-attachments/assets/2ee9703a-3394-4722-8203-97aa0545aae3)
 
