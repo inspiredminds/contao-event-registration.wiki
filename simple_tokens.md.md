@@ -1,6 +1,6 @@
 # Notifications and Simple Tokens
 
-The [terminal42/contao-notification_center extension](https://github.com/terminal42/contao-notification_center) is required to send notifications.
+The extension [terminal42/contao-notification_center](https://github.com/terminal42/contao-notification_center) is required to send notifications.
 
 ## Simple Tokens
 
