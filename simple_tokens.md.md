@@ -1,4 +1,8 @@
-# Simple Tokens
+# Notifications and Simple Tokens
+
+Notifications are delivered via the [terminal42/contao-notification_center extension](https://github.com/terminal42/contao-notification_center).
+
+## Simple Tokens
 
 Within notifications, _as well as the node content of the confirmation and cancellation modules_, the following simple tokens are available:
 
