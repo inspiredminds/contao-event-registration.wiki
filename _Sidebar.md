@@ -6,7 +6,7 @@
 - [Making events registrable](events.md)
   - [Defined own number of participants](event_registration_form.md)
 
--[Modules](frontend_modules.md)
+- [Modules](frontend_modules.md)
   - [Event Calendar](event_calendar.md)
   - [Event Registration Form](event_registration_form.md)
   - [Event Registration Confirmation](event_registration_confirmation.md)
