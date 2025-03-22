@@ -28,7 +28,7 @@
 
 - [Installation](installation.md)
 - [Events registrierbar machen](events_registrierbar_machen.md)
-  - [Teilnehmerzahl ändern](eigene_teilnehmerzahl.md)
+  - [Teilnehmerzahl ändern](event_registrierungsformular.md)
 - [Frontend Module](frontend_module_de.md)
   - [Event Kalender](event_kalender.md)
   - [Event Registrierungsformular](event_registrierungsformular.md)
