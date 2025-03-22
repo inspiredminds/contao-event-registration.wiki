@@ -19,6 +19,8 @@
 - [Simple Tokens](simple_tokens.md)
 - [Multiple Languages](multiple_languages.md)
 - [Displaying and Exporting Registrations](display_export_registrations.md)
+- [Notifications](notifications.md)
+- [Nodes](nodes.md)
 
 ### Deutsches Handbuch
 
@@ -41,3 +43,5 @@
 - [Simple Tokens](simple_tokens_de.md)
 - [Mehrsprachigkeit](mehrsprachigkeit.md)
 - [Registrierungen anzeigen und exportieren](registrierungen_anzeigen_exportieren.md)
+- [Benachrichtigungen](benachrichtigungen.md)
+- [Nodes](nodes-de.md)
