@@ -5,4 +5,4 @@
 **Via Contao-Manager:** Suche nach "Event Registration" oder "Event Registrierung" im Contao-Manager (Entwickler: Fritz Michael Gschwantner /
 
 
-[inspiredminds.at](https://www.inspiredminds.at){:target="_blank" rel="noopener"}
+[inspiredminds.at] (https://www.inspiredminds.at){:target="_blank" rel="noopener"}
