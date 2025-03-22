@@ -2,6 +2,6 @@
 
 **Via Composer:** `composer require inspiredminds/contao-event-registration`
 
-**Via Contao-Manager:** Search for "Event Registration" in the Contao Manager (Developer: Fritz Michael Gschwantner)
+**Via Contao-Manager:** Search for "Event Registration" in the Contao Manager (Developer: Fritz Michael Gschwantner / https://www.inspiredminds.at
 
 ![Event Registration](https://github.com/user-attachments/assets/f3e66726-6765-4e1e-82a4-0385859dca44)
