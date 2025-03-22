@@ -10,7 +10,7 @@ Dabei wird das Wissen vorausgesetzt, wie das Anlegen von Eventkalender und Event
 
 ***
 
-### Screenshots
+## Screenshots
 
 #### Veranstaltungskalender für die Anmeldung einzelner Veranstaltungen und einfachem Anmeldeformular:
 
