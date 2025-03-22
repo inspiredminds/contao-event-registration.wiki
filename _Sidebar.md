@@ -29,7 +29,7 @@
 - [Installation](installation.md)
 - [Events anlegen](events_anlegen.md)
   - [Teilnehmerzahl ändern](eigene_teilnehmerzahl.md)
-- [Frontend Module](front_module.md)
+- [Frontend Module](frontend_module_de.md)
   - [Event Kalender](event_kalender.md)
   - [Event Registrierungsformular](event_registrierungsformular.md)
   - [Event Registrierungsbestätigung](event_registrierungsbestaetigung.md)
