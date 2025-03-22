@@ -22,3 +22,17 @@ Die _Bestätigungs- und Stornierungsformulare_ können auf anderen Seiten eingef
 ## Veranstaltungsregistrierungsliste
 
 Mit dem Modul _Veranstaltungsregistrierungsliste_ können Sie eine Liste der Anmeldungen für die aktuelle Veranstaltung auf der Veranstaltungsseite anzeigen. Die Liste zeigt nur bestätigte Anmeldungen an, sofern die Anmeldebestätigung aktiviert ist. Abgesagte Anmeldungen werden nicht angezeigt. Standardmäßig `mod_event_registration_list` verwendet die Vorlage für jeden Eintrag ein automatisch generiertes Label entsprechend der DCA- `list.label` Konfiguration `tl_event_registration`. Die Standardkonfiguration verwendet die Felder `firstname` und `lastname`. Sollte Ihr eigenes Formular diese Werte jedoch nicht enthalten, müssen Sie eine benutzerdefinierte `mod_even_registration_list` Vorlage erstellen und die korrekten Felder entsprechend ausgeben. Alle übermittelten Werte des Registrierungsformulars für jede Anmeldung sind unter dem `form_data` Schlüssel verfügbar.
+
+**Beispiel:**
+
+```php
+<?php $this->extend('block_unsearchable'); ?>
+
+<?php $this->block('content'); ?>
+  <ul>
+    <?php foreach ($this->registrations as $registration): ?>
+      <li><?= $registration->form_data->my_form_field ?></li>
+    <?php endforeach; ?>
+  </ul>
+<?php $this->endblock(); ?>
+```
