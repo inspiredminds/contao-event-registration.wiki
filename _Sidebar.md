@@ -1,9 +1,9 @@
 ### English manual
 
 [Introduction](introduction.md)
+[Installing](installing.md)
 
-- [Installing](installing.md)
-- [Making events registrable](events.md)
+[Making events registrable](events.md)
   - [Defined own number of participants](event_registration_form.md)
 
 - [Modules](frontend_modules.md)
