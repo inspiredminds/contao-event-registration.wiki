@@ -7,12 +7,12 @@
   - [Defined own number of participants](event_registration_form.md)
 
 **Modules:**
-- [Frontend Modules](frontend_modules.md)
-  - [Event Calendar](event_calendar.md)
-  - [Event Registration Form](event_registration_form.md)
-  - [Event Registration Confirmation](event_registration_confirmation.md)
-  - [Event Registration Cancellation](event_registration_cancellation.md)
-  - [Event Registration List](event_registration_list.md)
+- [Event Calendar](event_calendar.md)
+- [Event Registration Form](event_registration_form.md)
+- [Event Registration Confirmation](event_registration_confirmation.md)
+- [Event Registration Cancellation](event_registration_cancellation.md)
+- [Event Registration List](event_registration_list.md)
+
 - [Multiple Registrations](multi_registrations.md)
   - [Event Registration Calendar](event_registration_calendar.md)
   - [Event Registration Form Multiple](event_registration_form_multiple.md)
