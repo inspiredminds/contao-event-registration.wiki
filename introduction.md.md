@@ -4,4 +4,6 @@ This documentation uses the example of a fictitious yoga school to demonstrate t
 
 It is assumed that you know how to create event calendars and events in Contao. The [Contao manual](https://docs.contao.org/manual/de/) is a very good source of information on this.
 
+**Screenshots**
+
 ![Registration calendar with Booking form](https://github.com/user-attachments/assets/1fa4c437-5bf2-4a3b-8fee-950f5242be93)
