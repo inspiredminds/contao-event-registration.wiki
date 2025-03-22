@@ -1,6 +1,10 @@
-# Simple Tokens
+# Benachrichtigungen und Simple Tokens
 
-**Innerhalb von Benachrichtigungen sowie den Knoteninhalten der *Bestätigungs- und Abbruchmodule* stehen folgende einfache Token zur Verfügung:**
+Benachrichtigungen werden über die [terminal42/contao-notification_center Erweiterung](https://github.com/terminal42/contao-notification_center) ausgeliefert.
+
+## Simple Tokens
+
+**Innerhalb von Benachrichtigungen sowie den Nodes (Knoteninhalten) der *Bestätigungs- und Abbruchmodule* stehen folgende einfache Token zur Verfügung:**
 
 - `##event_*##`: Alle Variablen des Ereignisses.
 - `##reg_*##`: Alle Variablen der Registrierung (dazu gehören alle Formulardaten).
