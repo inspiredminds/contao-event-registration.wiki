@@ -39,7 +39,7 @@
   - [Event Registrierungsformular Mehrfachregistrierung](event_registrierungsformular_mehr.md)
   - [Mitglieder Event Registrierungen](mitglieder_event_registrierungen.md)
 - [Template Variablen](template_variablen.md)
-- [Benachrichtigungen und Simple Tokens](simple_tokens_de.md)
+- [Benachrichtigungen und Simple Tokens](benachrichtigungen_und_simple_tokens.md)
 - [Mehrsprachigkeit](mehrsprachigkeit.md)
 - [Registrierungen anzeigen und exportieren](registrierungen_anzeigen_exportieren.md)
 - [Nodes](nodes-de.md)
