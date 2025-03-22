@@ -1,9 +1,8 @@
 # Einführung
 
-In dieser Dokumentation wird am Beispiel einer fiktiven Yogaschule die Registrierung von Veranstaltungen sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder gezeigt.
+In dieser Dokumentation wird am Beispiel der fiktiven Yogaschule "Yogibär" die Registrierung von Veranstaltungen sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder gezeigt.
 
-Dabei wird das Wissen vorausgesetzt, wie das Anlegen von Eventkalender und Events in Contao funktioniert. Eine sehr gute Informationsquelle hierzu bietet das [Contao-Handbuch](https://docs.contao.org/manual/de/).
-
+Die Yogaschule "Yogibär" bietet auf ihrer Website einen geschützten Mitgliederbereich an, wo Mitglieder Yogakusre buchen und stornieren können. Desweiteren findet sich auf der Website ein allgemeiner Event-Kalender, wo sich jeder Besucher für Veranstaltungen registrieren kann. 
 
 ***
 
