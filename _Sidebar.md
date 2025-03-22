@@ -27,7 +27,7 @@
 [Einführung](einfuehrung.md)
 
 - [Installation](installation.md)
-- [Events anlegen](events_anlegen.md)
+- [Events registrierbar machen](events_registrierbar_machen.md)
   - [Teilnehmerzahl ändern](eigene_teilnehmerzahl.md)
 - [Frontend Module](frontend_module_de.md)
   - [Event Kalender](event_kalender.md)
