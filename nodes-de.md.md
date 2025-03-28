@@ -1,4 +1,0 @@
-# Nodes
-
-## Was sind Nodes?
-
