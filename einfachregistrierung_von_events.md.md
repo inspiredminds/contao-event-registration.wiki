@@ -39,4 +39,9 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 ![grafik](https://github.com/user-attachments/assets/356a0077-15fe-4af8-9335-78442d4d34e3)
 
+**Frontendausgabe:**
+
+Details zum Event
+
+![grafik](https://github.com/user-attachments/assets/9a9f9c92-e901-4033-9974-30a7bcc5e714)
 
