@@ -14,6 +14,9 @@
 
 ![Registrierungsformular für einzelne Registrierungen](https://github.com/user-attachments/assets/bbce7b7f-debf-4ee3-a93e-7b79af32ae8f)
 
+![grafik](https://github.com/user-attachments/assets/709de2f3-07f6-40ea-9d60-e6689cb68687)
+
+
 ## Benutzerdefinierte Teilnehmerzahl festlegen (optional)
 
 Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch auch möglich, dem Teilnehmer, der sich für eine Veranstaltung anmeldet, die Anzahl der Personen für diese Anmeldung selbst zu überlassen. Fügen sie dazu ein neues Textfeld (vorzugsweise mit numerischer Validierung) mit dem Feldnamen `amount` in das Formular ein. Dadurch wird die Standardanzahl überschrieben und die Gesamtzahl der Anmeldungen erhöht sich ebenfalls um diesen Betrag.
@@ -24,3 +27,5 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 ![grafik](https://github.com/user-attachments/assets/02d61f93-ce11-4b8d-ba02-e14bf6adc41b)
 
 ![grafik](https://github.com/user-attachments/assets/d48bb1d9-b636-43b5-b806-5ba612357270)
+
+![grafik](https://github.com/user-attachments/assets/8363887b-8ac4-40eb-9e3b-7d900bde8f1f)
