@@ -12,7 +12,7 @@ Die Yogaschule "Yogibär" bietet auf ihrer Website einen geschützten Mitglieder
 
 Bild folgt
 
-#### Veranstaltungskalender für die Anmeldung mehrerer Veranstaltungen und Anmeldeformular:
+#### Veranstaltungskalender für die Anmeldung an Yogakurse (auch mehrere) und Anmeldeformular:
 
 ![Registrierungskalender mit Registrierungsformular](https://github.com/user-attachments/assets/8c070f0c-09b0-4f5d-8821-cf0af7f03657)
 
