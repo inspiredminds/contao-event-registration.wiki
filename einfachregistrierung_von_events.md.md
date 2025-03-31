@@ -22,6 +22,7 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 > [!NOTE]
 > Die Möglichkeit durch den Teilnehmer eine _benutzerdefinierte Teilnehmerzahl_ anzugeben, ist ausschließlich in Registrierungsformularen für einzelne Event-Registrierungen nutzbar, da hier der Bezug zu dem Event klar gegeben ist.
+
 ![grafik](https://github.com/user-attachments/assets/7c4b01b6-9bed-41fa-b598-eb181fbb3085)
 
 ![grafik](https://github.com/user-attachments/assets/d48bb1d9-b636-43b5-b806-5ba612357270)
