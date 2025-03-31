@@ -32,6 +32,7 @@
   - [Event Registrierungsbestätigung](event_registrierungsbestaetigung.md)
   - [Event Registrierungsstornierung](event_registierungsstornierung.md)
   - [Event Registrierungsliste](event_registrierungsliste.md)
+- [Unterschiede Einfachregistrierung und Mehrfachregistrerung](unterschiede.md)
 - [Einfachregistrierung von Events](einfachregistrierung_von_events.md)
 - [Mehrfachregistrierung von Events](mehrfachregistrierung_von_events.md)
 - [Template Variablen](template_variablen.md)
