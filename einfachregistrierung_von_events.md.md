@@ -1,14 +1,5 @@
 # Einfachregistrierung von Events
 
-## Event-Leser
-
-![grafik](https://github.com/user-attachments/assets/b57583ec-4e59-443a-8cf9-81aecb99701e)
-
-![grafik](https://github.com/user-attachments/assets/41b98f18-3f34-4505-9592-56672011fea7)
-
-![grafik](https://github.com/user-attachments/assets/356a0077-15fe-4af8-9335-78442d4d34e3)
-
-
 ## Registrierungskalender anlegen
 
 ![grafik](https://github.com/user-attachments/assets/40303dd3-aabe-4f73-9f72-89731269216e)
@@ -39,3 +30,13 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 ![grafik](https://github.com/user-attachments/assets/d48bb1d9-b636-43b5-b806-5ba612357270)
 
 ![grafik](https://github.com/user-attachments/assets/8363887b-8ac4-40eb-9e3b-7d900bde8f1f)
+
+## Event-Leser anlegen
+
+![grafik](https://github.com/user-attachments/assets/b57583ec-4e59-443a-8cf9-81aecb99701e)
+
+![grafik](https://github.com/user-attachments/assets/41b98f18-3f34-4505-9592-56672011fea7)
+
+![grafik](https://github.com/user-attachments/assets/356a0077-15fe-4af8-9335-78442d4d34e3)
+
+
