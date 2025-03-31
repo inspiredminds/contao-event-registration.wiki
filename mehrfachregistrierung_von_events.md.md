@@ -1,3 +1,4 @@
 # Mehrfachregistrierung von Events
 
-Die Erweiterung bietet die Möglichkeit, mehrere Events im Kalender per Ceckbox auszuwählen und diese dann zu registrieren.
+Die Erweiterung bietet die Möglichkeit, mehrere Events im Event-Registrierungskalender per Checkbox auszuwählen und dem Registrierungsformular zuzufügen.
+
