@@ -22,5 +22,5 @@ Für die Mehrfachregistrierung von Events benötigen sie in ihrem Registrierungs
 
 ![grafik](https://github.com/user-attachments/assets/aa04bc8c-5e7d-4611-8e2b-c03915ba86fe)
 
-![grafik](https://github.com/user-attachments/assets/d6fd9382-3720-4ff8-b031-db8dcbb243ae)
+![grafik](https://github.com/user-attachments/assets/1ba147fc-82c2-4d07-82f3-860ac299dc81)
 
