@@ -9,6 +9,8 @@
 
 ![grafik](https://github.com/user-attachments/assets/6a4d6dcc-06da-4fa2-a914-481d3638312b)
 
+![grafik](https://github.com/user-attachments/assets/af1147db-ffc0-4bf9-98d9-08cbe03728b1)
+
 
 ## Registrierungsformular anlegen
 
