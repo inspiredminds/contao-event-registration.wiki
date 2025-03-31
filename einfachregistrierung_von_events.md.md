@@ -4,6 +4,12 @@
 
 ## Event-Registrierungskalender anlegen
 
+![grafik](https://github.com/user-attachments/assets/40303dd3-aabe-4f73-9f72-89731269216e)
+
+![grafik](https://github.com/user-attachments/assets/cbe9b6d5-efcf-4c22-a733-7c9bd4ac624d)
+
+![grafik](https://github.com/user-attachments/assets/6a4d6dcc-06da-4fa2-a914-481d3638312b)
+
 
 
 ## Event-Registrierungsformular für einzelne Registrierungen anlegen
@@ -16,7 +22,6 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 > [!NOTE]
 > Die Möglichkeit durch den Teilnehmer eine _benutzerdefinierte Teilnehmerzahl_ anzugeben, ist ausschließlich in Registrierungsformularen für einzelne Event-Registrierungen nutzbar, da hier der Bezug zu dem Event klar gegeben ist.
+![grafik](https://github.com/user-attachments/assets/7c4b01b6-9bed-41fa-b598-eb181fbb3085)
 
-![Feld für benutzerdefinierte Teilnehmerzahl](https://github.com/user-attachments/assets/0999e973-aa31-478d-a8a4-b1476d3a99d2)
-
-![Feld für benutzerdefinierte Teilnehmerzahl](https://github.com/user-attachments/assets/a555bae7-1308-48aa-a17e-2938a89233ef)
+![grafik](https://github.com/user-attachments/assets/d48bb1d9-b636-43b5-b806-5ba612357270)
