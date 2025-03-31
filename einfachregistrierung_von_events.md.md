@@ -1,5 +1,13 @@
 # Einfachregistrierung von Events
 
+## Event-Leser
+
+![grafik](https://github.com/user-attachments/assets/b57583ec-4e59-443a-8cf9-81aecb99701e)
+
+![grafik](https://github.com/user-attachments/assets/41b98f18-3f34-4505-9592-56672011fea7)
+
+![grafik](https://github.com/user-attachments/assets/356a0077-15fe-4af8-9335-78442d4d34e3)
+
 
 ## Registrierungskalender anlegen
 
