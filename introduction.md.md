@@ -8,11 +8,20 @@ It is assumed that you know how to create event calendars and events in Contao. 
 
 #### Registration calendar for registering individual events and simple registration form
 
-<img width="804" height="291" alt="kalender-ohne-einzelregistrierung" src="https://github.com/user-attachments/assets/a11b7ad2-fcb3-4da6-b4fc-6265d10ce10e" />
+<img width="879" height="469" alt="Screenshot 2025-08-16 214534" src="https://github.com/user-attachments/assets/4b9d52ad-18f1-43d3-bdac-a48f191da473" />
 
-<img width="606" height="356" alt="buchungsformular-einfach" src="https://github.com/user-attachments/assets/2cc86360-3496-4945-9b26-b7589f82de41" />
+
+<img width="865" height="425" alt="Screenshot 2025-08-16 215022" src="https://github.com/user-attachments/assets/c8a2057b-6af5-4b40-85a3-df7092133e32" />
+
+<img width="869" height="567" alt="Screenshot 2025-08-16 214718" src="https://github.com/user-attachments/assets/257c512d-4c44-4c00-9bb9-8e949d235563" />
+
 
 
 #### Event registration calendar for registering multiple events and registration form
 
-![Registration calendar with registration form](https://github.com/user-attachments/assets/1fa4c437-5bf2-4a3b-8fee-950f5242be93)
+
+<img width="875" height="590" alt="Screenshot 2025-08-16 214411" src="https://github.com/user-attachments/assets/3c252f08-9197-45eb-9429-809a61366c74" />
+
+
+<img width="876" height="499" alt="Screenshot 2025-08-16 214506" src="https://github.com/user-attachments/assets/cceac09f-0a8d-453f-abf1-e70085e7ad7f" />
+
