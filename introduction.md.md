@@ -8,7 +8,10 @@ It is assumed that you know how to create event calendars and events in Contao. 
 
 #### Registration calendar for registering individual events and simple registration form
 
-Image follows 
+<img width="804" height="291" alt="kalender-ohne-einzelregistrierung" src="https://github.com/user-attachments/assets/a11b7ad2-fcb3-4da6-b4fc-6265d10ce10e" />
+
+<img width="606" height="356" alt="buchungsformular-einfach" src="https://github.com/user-attachments/assets/2cc86360-3496-4945-9b26-b7589f82de41" />
+
 
 #### Event registration calendar for registering multiple events and registration form
 
