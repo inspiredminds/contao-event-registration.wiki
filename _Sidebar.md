@@ -24,6 +24,8 @@
 
 - [Einführung](einfuehrung.md)
 - [Installation](installation.md)
+- [Beispiel 1](beispiel1.md)
+- [Beispiel 2](beispiel2.md)
 - [Events registrierbar machen](events_registrierbar_machen.md)
   - [Teilnehmerzahl ändern](event_registrierungsformular.md)
 - [Frontend Module](frontend_module_de.md)
