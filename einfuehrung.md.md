@@ -20,7 +20,7 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 ## Beispiel 2
 
-#### Kalender für die Anmeldung an einzelnen oder mehreren Yogakurse über ein Anmeldeformular:
+#### Kalender für die Anmeldung an einzelnen oder mehreren Yogakursen über ein Anmeldeformular:
 
 [Anleitung zur Umsetzung dieses Beispiels](url)
 
