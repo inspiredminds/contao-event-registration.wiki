@@ -1,8 +1,8 @@
 # Einführung
 
-In dieser Dokumentation wird am Beispiel der fiktiven Yogaschule "Yogibär" die Registrierung von Veranstaltungen sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder gezeigt.
+In dieser Dokumentation wird am Beispiel der fiktiven Yogaschule "Yogibär" die Registrierung von Veranstaltungen (Beispiel 1) sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder (Beispiel 2) gezeigt.
 
-Die Yogaschule "Yogibär" bietet auf ihrer Website einen geschützten Mitgliederbereich an, wo Mitglieder Yogakusre buchen und stornieren können. Desweiteren findet sich auf der Website ein allgemeiner Event-Kalender, wo sich jeder Besucher für Veranstaltungen registrieren kann. 
+Die Yogaschule bietet auf ihrer Website einen Event-Kalender mit und ohne registrierbaren Events an. Besucher können Events buchen. Desweiteren gibt es einen geschützten Mitgliederbereich, wo Mitglieder Yogakurse buchen und stornieren können. Desweiteren findet sich auf der Website ein . 
 
 ***
 
