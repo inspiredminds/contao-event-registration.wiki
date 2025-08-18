@@ -16,9 +16,9 @@ Bei Klick auf ein Event im Kalender werden Details dieses Events angezeigt. Ist 
 
 ## Anlegen eines Event-Registrierungsformulars als Frontend-Modul
 
-Im **Beispiel 1** ist es so, dass bei Klick auf ein registrierbares Event die Details sowie das Registrierungsformular angezeigt werden. Damit das Registrierungsformular nur bei registrierbaren Events angezeigt und bei nicht registrierten Events nicht, muss das Registrierungsformular als Frontend-Modul angelegt werden UND sich auf der seleben Seite wie der Event-Leser befinden.
+Im **Beispiel 1** ist es so, dass bei Klick auf ein registrierbares Event die Details sowie das Registrierungsformular angezeigt werden. Damit das Registrierungsformular nur bei registrierbaren Events angezeigt wird und bei nichtregistrierbaren Events nicht, muss das Registrierungsformular als Frontend-Modul angelegt werden UND sich auf der selben Seite wie der Event-Leser befinden.
 
-Wird das Registrierungsformular welches mit dem Formulargenerator ersteltt wurde in die Seite eingebunden, wird dieses Formular immer angezeigt. Also auch bei nicht registrierbaren Events.
+Wird das Registrierungsformular welches mit dem Formulargenerator ersteltt wurde in die Seite eingebunden, wird dieses Formular immer angezeigt. Also auch bei Auswahl nichtregistrierbaren Events.
 
 ## Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator
 
