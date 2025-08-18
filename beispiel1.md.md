@@ -7,8 +7,8 @@ Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events ange
 **Beschrieben wird:**
 
 * Anlegen eines Event-Registrierungsformulars als Frontend-Modul (Registrierungsformular wird nur angezeigt wenn ein Event registrierbar ist)
-* Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator  (Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist)
-* Hinzufügen eines Feldes für eine benutzerdefinierte Teilnehmeranzahl (optional und nur nutzbar bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars)
+* Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator (Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist)
+* Hinzufügen eines Feldes für eine benutzerdefinierte Teilnehmeranzahl (optional, nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars)
 * Anlegen eines **Event-Kalenders**
 * Anlegen von **Events**
 * Events registrierbar machen
@@ -30,7 +30,7 @@ Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events ange
 ## Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator
 
 > [!NOTE]
-> Die Nutzung eines Event-Registrierungsformulars als **Formular** ist möglich, wenn sie **ausschließlich  registrierbare** Events in ihrem Events-Kalender haben.
+> Die Nutzung eines Event-Registrierungsformulars als **Formular** ist möglich, wenn sie **ausschließlich registrierbare** Events in ihrem Events-Kalender befinden.
 
 Erstellen sie im Contao-Formulargenerator ein Registrierungsformular nach ihren Wünschen.
 
