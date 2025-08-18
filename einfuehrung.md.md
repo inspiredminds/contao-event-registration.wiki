@@ -1,6 +1,6 @@
 # Einführung
 
-In dieser Dokumentation wird am Beispiel fiktiven Yogaschule die Registrierung von Veranstaltungen ([Beispiel 1](beispiel1)) sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder ([Beispiel 2](beispiel2)) gezeigt.
+In dieser Dokumentation wird am Beispiel einer fiktiven Yogaschule die Registrierung von Veranstaltungen ([Beispiel 1](beispiel1)) sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder ([Beispiel 2](beispiel2)) gezeigt.
 
 Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrierbare und nicht registrierbare Events enthält. Desweiteren gibt es einen geschützten Mitgliederbereich, wo registrierte Mitglieder Yogakurse buchen und stornieren können.
 
