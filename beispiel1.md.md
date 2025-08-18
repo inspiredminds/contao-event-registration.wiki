@@ -109,7 +109,7 @@ In unserem Beispiel ist der Events-Kalender auf der Startseite eingebunden.
 
 Wie sie Kalender und Events in Contao anlegen, ist nicht Hauptbestandteil dieser Dokumentation. Eine ausführliche Anleitung finden sie im [Contao Handbuch](https://docs.contao.org/manual/de/core-erweiterung/kalender/).
 
-Nachdem der Events-Kalender angelegt wurde, können diesem Events hinzugefügt werden.
+Nachdem der Events-Kalender angelegt wurde, können diesem Events hinzufügen.
 
 <img width="861" height="528" alt="events" src="https://github.com/user-attachments/assets/e707e0ea-5310-473e-a57d-27d85719ba8a" />
 
@@ -210,4 +210,5 @@ Die Registrierung bezieht sich immer auf das im Kalender angeklickte Event. In d
 
 ### Events-Kalender und Detailansicht eines buchbaren Events (das Registrierungsformular für dieses Event wird angezeigt)
 
-<img width="650" height="677" alt="Events-Kalender und Detailansicht eines buchbaren Events" src="https://github.com/user-attachments/assets/99b33d81-c022-4f96-9074-3d5e64e4cba6" />
+<img width="967" height="995" alt="Events-Kalender und Detailansicht eines buchbaren Events" src="https://github.com/user-attachments/assets/e39b8612-1537-4ab4-90be-b46b57bed3a5" />
+
