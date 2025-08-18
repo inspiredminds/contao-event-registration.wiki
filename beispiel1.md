@@ -1,8 +1,19 @@
 # Beispiel 1
 
-Einleitungstext
+Das Beispiel 1 bildet einen typischen Veranstaltungskalender ab, der registrierbare und nicht registrierbare Veranstaltungen (Events) enthält.
+Bei Klick auf ein Event im Kalender werden Details dieses Events angezeigt. Ist eine Registrierung für das angeklickte Event möglich, erscheint ein Registrierungsformular.
 
-## Ein Registrierungsformular anlegen
+**Beschrieben wird:**
+
+* Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator
+* Ein Feld für eine benutzerdefinierte Teilnehmeranzahl hinzufügen (optional)
+* Anlegen eines **Event-Kalenders**
+* Anlegen von **Events**
+* Events registrierbar machen
+* Anlegen eines **Event-Lesers** um Details eines Events auszugeben
+
+
+## Ein Event-Registrierungsformular anlegen
 
 Erstellen sie im Contao Formulargenerator ein Registrierungsformular nach ihren Wünschen.
 
@@ -10,7 +21,6 @@ Erstellen sie im Contao Formulargenerator ein Registrierungsformular nach ihren 
 
 
 <img width="800" height="310" alt="registrierungsformular-single" src="https://github.com/user-attachments/assets/d3e8e07f-92ee-492b-b3ab-979dc586e214" />
-
 
 
 **Einfaches Event-Registrierungsformular mit den Feldern:**
@@ -23,7 +33,7 @@ Erstellen sie im Contao Formulargenerator ein Registrierungsformular nach ihren 
 
 <img width="679" height="286" alt="formularfelder" src="https://github.com/user-attachments/assets/ebc5f9ab-6a1c-45c1-a0dd-6b88da3ec57f" />
 
-### Feld für eine benutzerdefinierte Teilnehmerzahl (optional)
+### Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional)
 
 Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch auch möglich, dem Teilnehmer, der sich für eine Veranstaltung anmeldet, die Anzahl der Personen für diese Anmeldung selbst zu überlassen. Fügen sie dazu ein neues Textfeld (vorzugsweise mit numerischer Validierung) mit dem Feldnamen `amount` in das Formular ein. Dadurch wird die Standardanzahl überschrieben und die Gesamtzahl der Anmeldungen erhöht sich ebenfalls um diesen Betrag.
 
@@ -97,7 +107,9 @@ In unserem Beispiel ist der Events-Kalender auf der Startseite eingebunden.
 
 ## Events anlegen
 
-Nachdem der Events-Kalender angelegt wurde, können in diesen Events angelegt werden.
+Wie sie Kalender und Events in Contao anlegen, ist nicht Hauptbestandteil dieser Dokumentation. Eine ausführliche Anleitung finden sie im [Contao Handbuch](https://docs.contao.org/manual/de/core-erweiterung/kalender/).
+
+Nachdem der Events-Kalender angelegt wurde, können diesem Events hinzugefügt werden.
 
 <img width="861" height="528" alt="events" src="https://github.com/user-attachments/assets/e707e0ea-5310-473e-a57d-27d85719ba8a" />
 
@@ -107,10 +119,12 @@ Nachdem der Events-Kalender angelegt wurde, können in diesen Events angelegt we
 * In den Eigenschaften eines Events befindet sich der Bereich **"Registrierung"**. 
 * Aktivieren sie hier die Checkbox "Registrierung erlauben".
 * Als Registrierungsformular wählen sie das zuvor erstellte Event-Registrierungsformular.
-* Geben sie die mögliche minimale und maximale Registrierungsanzahl an. (optional)
-* Sie können ein Enddatum der Registrierung und Stornierung angeben (beides optional)
-* Muss der Teilnehmer die Registrierung erst bestätigen, aktivieren sie die Checkbox "Bestätigung erforderlich". Der Teilnehmer erhält eine EMail mit einem Bestätigungslink.
-* Sie können eine Warteliste nutzen. Falls das Teilnehmermaximum erreicht ist, kommen weitere Teilnehmer auf diese Liste. Teilnehmer auf der Warteliste werden per EMail informiert.
+* Geben sie die _minimale_ und / oder _maximale Teilnehmeranzahl_ an (beide Angaben sind optional)
+* Fügen sie ein Datum und eine Uhrzeit für das _Ende der Registrierung_ hinzu (optionale Angabe)
+* Fügen sie ein Datum und eine Uhrzeit für das _Ende der Stornierung_ hinzu (optionale Angabe)-
+* Setzen sie den Haken bei _Bestätigung erforderlich_ falls der Teilnehmer eine Benachrichtigung per E-Mail erhalten soll, in der er die Registrierung per Bestätigungslink erst bestätigen muss.
+* Setzen sie den Haken bei _Warteliste aktivieren_ falls der Teilnehmer auf die Warteliste gesetzt werden soll, falls das Event ausgebucht ist (Angabe im Feld _Maximale Anzahl_ ist erreicht).
+* Geben sie die Benachrichtigung für den Teilnehmer an, sobald dieser von der Warteliste auf die reguläre Liste vorrückt.
 
 <img width="868" height="482" alt="registrierung-erlauben" src="https://github.com/user-attachments/assets/dd4e4e90-f249-4528-a81a-04f138c7fc16" />
 
@@ -187,6 +201,13 @@ Die Registrierung bezieht sich immer auf das im Kalender angeklickte Event. In d
 
 <img width="1062" height="483" alt="Inhalstelemente Events-Kalender, Event-Leser und Registrierungsformular" src="https://github.com/user-attachments/assets/3d7f7259-918f-4b9e-96b7-862c38a34825" />
 
-* Ausgabe im Frontend
+## Ausgaben im Frontend
+
+### Events-Kalender und Detailansicht eines nicht buchbaren Events (das Resgistrierungsformular wird nicht angezeigt)
+
+<img width="1120" height="667" alt="Events-Kalender und Detailansicht eines nicht buchbaren Events" src="https://github.com/user-attachments/assets/3f4088db-336b-4453-92c7-5f6f9d10606d" />
 
 
+### Events-Kalender und Detailansicht eines buchbaren Events (das Registrierungsformular für dieses Event wird angezeigt)
+
+<img width="650" height="677" alt="Events-Kalender und Detailansicht eines buchbaren Events" src="https://github.com/user-attachments/assets/99b33d81-c022-4f96-9074-3d5e64e4cba6" />
