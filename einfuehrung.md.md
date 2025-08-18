@@ -10,7 +10,7 @@ Die Yogaschule bietet auf ihrer Website einen Event-Kalender mit und ohne regist
 
 #### Kalender für die Anmeldung einzelner Veranstaltungen über ein einfaches Anmeldeformular. Anzeige von Details bei Klick auf das Event (optional):
 
-[Anleitung zur Umsetzung dieses Beispiels](url)
+[Anleitung zur Umsetzung dieses Beispiels](beispiel1)
 
 <img width="870" height="469" alt="Screenshot 2025-08-16 214534" src="https://github.com/user-attachments/assets/2b4e7c50-4712-4b03-8f4e-f1168df0756e" />
 
