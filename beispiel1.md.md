@@ -1,19 +1,26 @@
 # Beispiel 1
 
-Das Beispiel 1 bildet einen typischen Veranstaltungskalender ab, der registrierbare und nicht registrierbare Veranstaltungen (Events) enthält.
+**Beispiel 1** bildet einen typischen Veranstaltungskalender ab, der registrierbare und nicht registrierbare Veranstaltungen (Events) enthält.
 Bei Klick auf ein Event im Kalender werden Details dieses Events angezeigt. Ist eine Registrierung für das angeklickte Event möglich, erscheint ein Registrierungsformular.
+
 
 **Beschrieben wird:**
 
-* Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator
+* Anlegen eines Event-Registrierungsformulars als Frontend-Modul (Registrierungsformular wird nur angezeigt wenn ein Event registrierbar ist)
+* Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator  (Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist)
 * Ein Feld für eine benutzerdefinierte Teilnehmeranzahl hinzufügen (optional)
 * Anlegen eines **Event-Kalenders**
 * Anlegen von **Events**
 * Events registrierbar machen
 * Anlegen eines **Event-Lesers** um Details eines Events auszugeben
 
+## Anlegen eines Event-Registrierungsformulars als Frontend-Modul
 
-## Ein Event-Registrierungsformular anlegen
+Im **Beispiel 1** ist es so, dass bei Klick auf ein registrierbares Event die Details sowie das Registrierungsformular angezeigt werden. Damit das Registrierungsformular nur bei registrierbaren Events angezeigt und bei nicht registrierten Events nicht, muss das Registrierungsformular als Frontend-Modul angelegt werden UND sich auf der seleben Seite wie der Event-Leser befinden.
+
+Wird das Registrierungsformular welches mit dem Formulargenerator ersteltt wurde in die Seite eingebunden, wird dieses Formular immer angezeigt. Also auch bei nicht registrierbaren Events.
+
+## Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator
 
 Erstellen sie im Contao Formulargenerator ein Registrierungsformular nach ihren Wünschen.
 
@@ -201,14 +208,16 @@ Die Registrierung bezieht sich immer auf das im Kalender angeklickte Event. In d
 
 <img width="1062" height="483" alt="Inhalstelemente Events-Kalender, Event-Leser und Registrierungsformular" src="https://github.com/user-attachments/assets/3d7f7259-918f-4b9e-96b7-862c38a34825" />
 
+***
+
 ## Ausgaben im Frontend
 
-### Events-Kalender und Detailansicht eines nicht buchbaren Events (das Resgistrierungsformular wird nicht angezeigt)
+### Events-Kalender und Detailansicht eines nicht buchbaren Events (das Registrierungsformular wird **nicht** angezeigt)
 
 <img width="1120" height="667" alt="Events-Kalender und Detailansicht eines nicht buchbaren Events" src="https://github.com/user-attachments/assets/3f4088db-336b-4453-92c7-5f6f9d10606d" />
 
 
-### Events-Kalender und Detailansicht eines buchbaren Events (das Registrierungsformular für dieses Event wird angezeigt)
+### Events-Kalender und Detailansicht eines buchbaren Events (das Registrierungsformular für dieses Event **wird angezeigt**)
 
 <img width="967" height="995" alt="Events-Kalender und Detailansicht eines buchbaren Events" src="https://github.com/user-attachments/assets/e39b8612-1537-4ab4-90be-b46b57bed3a5" />
 
