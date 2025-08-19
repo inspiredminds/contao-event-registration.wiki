@@ -2,9 +2,8 @@
 
 - [Introduction](introduction.md)
 - [Installing](installing.md)
-- [Modules](frontend_modules.md)
-  - [Event Calendar](event_calendar.md)
-  - [Event Registration Form](event_registration_form.md)
+
+
   - [Event Registration Confirmation](event_registration_confirmation.md)
   - [Event Registration Cancellation](event_registration_cancellation.md)
   - [Event Registration List](event_registration_list.md)
