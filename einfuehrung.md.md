@@ -12,7 +12,8 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 [Anleitung zur Umsetzung dieses Beispiels](beispiel1)
 
-<img width="870" height="469" alt="Screenshot 2025-08-16 214534" src="https://github.com/user-attachments/assets/2b4e7c50-4712-4b03-8f4e-f1168df0756e" />
+<img width="870" height="436" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/6b435dd0-fae3-4262-9b8e-4c7641007c8a" />
+
 
 <img width="870" height="425" alt="Screenshot 2025-08-16 215022" src="https://github.com/user-attachments/assets/10005eef-a303-4c50-80c3-8ca63038c96c" />
 
