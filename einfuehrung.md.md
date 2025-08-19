@@ -21,9 +21,10 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 ## Beispiel 2
 
-* Kalender für die Anmeldung an einzelnen oder mehreren Yogakursen über ein Anmeldeformular duch registrierte Mitglieder.
+* Kalender für die Anmeldung an einzelnen oder mehreren Yogakursen für registrierte Mitglieder
 * Mitglied erhält eine EMail mit Bestätigungslink
-* Mitglied kann registrierte Kurse sehen und auch hier bestätigen oder stornieren
+* Mitglied kann registrierte Kurse im geschützten Mitgliederbereich einsehen und auch hier bestätigen oder stornieren.
+* Administrator kann im Backend de Registrierungen einsehen und bearbeiten
 
 [Anleitung zur Umsetzung dieses Beispiels](url)
 
