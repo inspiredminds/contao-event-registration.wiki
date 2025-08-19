@@ -32,9 +32,7 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 <img width="1000" height="650" alt="Screenshot 2025-08-19 175949" src="https://github.com/user-attachments/assets/0c5d3884-81fa-455f-9214-708590793ac0" />
 
-* "Buchung absenden"
-
-<img width="1000" height="650" alt="Screenshot 2025-08-19 180023" src="https://github.com/user-attachments/assets/0f76b4a5-7461-4344-9bb2-4045c3da7006" />
+<img width="1000" height="723" alt="Screenshot 2025-08-19 180023" src="https://github.com/user-attachments/assets/abb392ed-74a2-4281-831c-50d615c21a6c" />
 
 
 ***
