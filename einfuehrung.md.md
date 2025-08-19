@@ -25,6 +25,7 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 [Anleitung zur Umsetzung dieses Beispiels](url)
 
-<img width="870" height="590" alt="Screenshot 2025-08-16 214411" src="https://github.com/user-attachments/assets/25d7dc10-2ee2-46cd-8adf-bd89d115fe06" />
+<img width="870" height="468" alt="Screenshot 2025-08-19 150147" src="https://github.com/user-attachments/assets/2ab8da25-30f2-40ca-a815-87ce8acfe8c6" />
 
-<img width="870" height="499" alt="Screenshot 2025-08-16 214506" src="https://github.com/user-attachments/assets/80da6aad-4927-4be1-a772-2f00b068c4df" />
+
+<img width="751" height="571" alt="Screenshot 2025-08-19 150343" src="https://github.com/user-attachments/assets/5fd767e4-d374-4d4e-b6d2-6ccbf001c2f5" />
