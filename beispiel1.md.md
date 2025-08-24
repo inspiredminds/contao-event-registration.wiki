@@ -7,12 +7,18 @@ Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events ange
 
 * [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
 * [Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
-* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen) 
+* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen)
+ 
 * [Events-Kalender anlegen](#Events-Kalender-anlegen)
 * [Events-Kalender in die Webseite einbinden](#Events-Kalender-in-die-Webseite-einbinden)
+
 * [Events anlegen](#Events-anlegen)
 * [Events registrierbar machen](#Events-registrierbar-machen)
+
 * [Anlegen eines Event-Lesers](#Anlegen-eines-Event-Lesers)
+* [Event-Leser in die Startseite einbinden](#Event-Leser-in-die-Startseite-einbinden)
+
+* [Registrierungsformular in die Webseite einbinden](#Registrierungsformular-in-die-Webseite-einbinden)
 * [Ausgaben im Frontend](#Ausgaben-im-Frontend)
 
 
