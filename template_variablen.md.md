@@ -25,7 +25,7 @@
 	<li><b>Stornierungsende:</b> <?php echo date("d.m.Y H:i", $this->reg_cancelEnd); ?></li>
   </ul>
 ```
-### Frontendeausgabe:
+### Frontendausgabe:
 
 <img width="906" height="135" alt="Screenshot 2025-08-24 152103" src="https://github.com/user-attachments/assets/d6b83420-1a9f-456b-b54f-d0ec621b3226" />
 
