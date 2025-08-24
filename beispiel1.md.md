@@ -1,36 +1,45 @@
 # Beispiel 1
 
 **Beispiel 1** bildet einen typischen Veranstaltungskalender ab, der registrierbare und nicht registrierbare Veranstaltungen (Events) enthalten kann.
-Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events angezeigt. Handelt es sich um ein registrierbares Event, erscheint das Registrierungsformular.
+
+Bei Klick auf ein beliebiges Event werden Details dieses Events angezeigt. 
+
+Handelt es sich um ein registrierbares Event, erscheint ausserdem noch das Registrierungsformular.
+
+<img width="879" height="469" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/ad2b3faf-f406-40d7-8a25-50a7591ae083" />
+
+
 
 **Navigation:**
 
 * [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
-* [Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
-* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen)
- 
+* [Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
+* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen) 
 * [Events-Kalender anlegen](#Events-Kalender-anlegen)
 * [Events-Kalender in die Webseite einbinden](#Events-Kalender-in-die-Webseite-einbinden)
-
 * [Events anlegen](#Events-anlegen)
 * [Events registrierbar machen](#Events-registrierbar-machen)
-
 * [Anlegen eines Event-Lesers](#Anlegen-eines-Event-Lesers)
 * [Event-Leser in die Startseite einbinden](#Event-Leser-in-die-Startseite-einbinden)
-
 * [Registrierungsformular in die Webseite einbinden](#Registrierungsformular-in-die-Webseite-einbinden)
 * [Ausgaben im Frontend](#Ausgaben-im-Frontend)
 
 
+***
 
 ## Anlegen eines Event-Registrierungsformulars als Frontend-Modul
 
-*  (Registrierungsformular wird nur angezeigt wenn ein Event registrierbar ist)
+**Dieses Registrierungsformular wird nur auf der Website angezeigt, wenn ein registrierbares Event ausgewählt ist.**
 
 > [!NOTE]
-> Die Nutzung eines Event-Registrierungsformulars als **Modul** ist notwendig, wenn sie **registrierbare und nicht registrierbare** Events in einem Events-Kalender haben. Ansonsten gibt es eine Fehlermeldung, wenn sie ein nichtregistrierbares Event auswählen und registrieren möchten
+> Die Nutzung eines Event-Registrierungsformulars als **Modul** ist notwendig, wenn sie **registrierbare und nicht registrierbare** Events in einem Events-Kalender haben. Ansonsten gibt es eine Fehlermeldung, wenn sie ein nichtregistrierbares Event auswählen und registrieren möchten (bei Nutzung eines mit dem Contao-Formulargenerator erstellten Formulars)
 
-* Klicken sie auf "Themes" und "Frontend-Module" bearbeiten
+* Klicken sie im Bereich "LAYOUT" auf "Themes" und dann auf "Frontend-Module" bearbeiten
+
+<img width="234" height="129" alt="Themes" src="https://github.com/user-attachments/assets/9680d000-9995-4256-aea4-f4eb609dc3cf" />
+
+<img width="928" height="244" alt="Frontend-Module bearbeiten" src="https://github.com/user-attachments/assets/b77812ca-b2fd-4b89-b84d-38f0e2d37663" />
+
 * Klicken sie auf **Neu** (Neues Modul erstellen)
 * Vergeben sie einen aussagekräftigen Namen (z.B. "Event-Registrierungsformular (single module)")
 * Vergeben sie eine Überschrift (optional)
@@ -38,12 +47,18 @@ Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events ange
 * Modul-Template "mod_event_registration_form (Standard)" oder ein von ihnen erstelltes Template
 * **Speichern** oder **Speichern und schließen**
 
+
+<img width="933" height="792" alt="Eigenschaften Event-Registrierungsformular" src="https://github.com/user-attachments/assets/0b97d971-cb51-4d5d-8e20-1922e5f11b55" />
+
+
+***
+
 ## Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator
 
-* (Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist)
+**Dieses Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist.**
 
 > [!NOTE]
-> Die Nutzung eines Event-Registrierungsformulars als **Formular** ist möglich, wenn sie **ausschließlich registrierbare** Events in ihrem Events-Kalender befinden.
+> Die Nutzung eines Event-Registrierungsformulars aus dem Contao-Formulargenerator ist möglich, wenn sie **ausschließlich registrierbare** Events in ihrem Events-Kalender befinden. Dieses Formular ist immer auf der Seite sichtbar.
 
 Erstellen sie im Contao-Formulargenerator ein Registrierungsformular nach ihren Wünschen.
 
@@ -65,7 +80,8 @@ Erstellen sie im Contao-Formulargenerator ein Registrierungsformular nach ihren 
 
 ### Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional) 
 
-* nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars
+> [!NOTE]
+> nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars
 
 Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch auch möglich, dem Teilnehmer, der sich für eine Veranstaltung anmeldet, die Anzahl der Personen für diese Anmeldung selbst zu überlassen. Fügen sie dazu ein neues Textfeld (vorzugsweise mit numerischer Validierung) mit dem Feldnamen `amount` in das Formular ein. Dadurch wird die Standardanzahl überschrieben und die Gesamtzahl der Anmeldungen erhöht sich ebenfalls um diesen Betrag.
 
@@ -83,9 +99,7 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 <img width="688" height="349" alt="formularfelder-mit-anzahl-teilnehmer" src="https://github.com/user-attachments/assets/aa6468b2-b5ce-443f-8b02-ff3b8e144f55" />
 
-
-> [!NOTE]
-> Die Möglichkeit durch den Teilnehmer eine _benutzerdefinierte Teilnehmerzahl_ anzugeben, ist ausschließlich in Registrierungsformularen für einzelne Event-Registrierungen nutzbar, da hier der Bezug zu dem Event klar gegeben ist.
+***
 
 ## Events-Kalender anlegen
 
@@ -219,7 +233,7 @@ Die Registrierung bezieht sich immer auf das im Kalender angeklickte Event. In d
 
 <img width="226" height="326" alt="Inhaltselement Artikel" src="https://github.com/user-attachments/assets/6555c537-72fa-4855-8658-2f8f3c8b35a6" />
 
-* "Neu" (Neues Inhalstelement nach dem "Event-Leser" einfügen
+* "Neu" (Neues Inhaltselement nach dem "Event-Leser" einfügen
 
 <img width="1261" height="442" alt="Neues Element nach dem Event-Leser einfügen" src="https://github.com/user-attachments/assets/26cf9dee-28d7-43d1-a7b4-13aecaf676af" />
 
