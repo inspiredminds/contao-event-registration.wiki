@@ -20,7 +20,7 @@ The following template variables are available in event templates as well as the
 	<li><b>Registrations:</b> <?= $this->registrationCount ?></li>
         <li>This course will take place with a <b>minimum of <?= $this->reg_min ?></b></li>
 	<li><b>Max. participants:</b> <?= $this->reg_max ?></li>
-	<li><b>End of registration:</b> <?php echo date("d.m.Y H:i", $this->reg_regEnd); ?></li>
-	<li><b>End of cancellation:</b> <?php echo date("d.m.Y H:i", $this->reg_cancelEnd); ?></li>
+	<li><b>End of registration:</b> <?php echo date("m-d-Y H:i", $this->reg_regEnd); ?></li>
+	<li><b>End of cancellation:</b> <?php echo date("m-d-Y H:i", $this->reg_cancelEnd); ?></li>
   </ul>
 ```
