@@ -2,7 +2,7 @@
 
 - [Introduction](introduction.md)
 - [Installing](installing.md)
-- [Template variables]()template_variables.md)
+- [Template variables](template_variables.md)
 
 
 ### Deutsches Handbuch
