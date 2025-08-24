@@ -15,7 +15,9 @@ Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events ange
 
 
 
-## Anlegen eines Event-Registrierungsformulars als Frontend-Modul (Registrierungsformular wird nur angezeigt wenn ein Event registrierbar ist)
+## Anlegen eines Event-Registrierungsformulars als Frontend-Modul
+
+*  (Registrierungsformular wird nur angezeigt wenn ein Event registrierbar ist)
 
 > [!NOTE]
 > Die Nutzung eines Event-Registrierungsformulars als **Modul** ist notwendig, wenn sie **registrierbare und nicht registrierbare** Events in einem Events-Kalender haben. Ansonsten gibt es eine Fehlermeldung, wenn sie ein nichtregistrierbares Event auswählen und registrieren möchten
@@ -28,7 +30,9 @@ Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events ange
 * Modul-Template "mod_event_registration_form (Standard)" oder ein von ihnen erstelltes Template
 * **Speichern** oder **Speichern und schließen**
 
-## Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator (Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist)
+## Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator
+
+* (Registrierungsformular wird immer angezeigt auch wenn ein Event nicht registrierbar ist)
 
 > [!NOTE]
 > Die Nutzung eines Event-Registrierungsformulars als **Formular** ist möglich, wenn sie **ausschließlich registrierbare** Events in ihrem Events-Kalender befinden.
@@ -51,7 +55,9 @@ Erstellen sie im Contao-Formulargenerator ein Registrierungsformular nach ihren 
 
 <img width="679" height="286" alt="formularfelder" src="https://github.com/user-attachments/assets/ebc5f9ab-6a1c-45c1-a0dd-6b88da3ec57f" />
 
-### Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional) (nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars)
+### Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional) 
+
+* (nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars)
 
 Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch auch möglich, dem Teilnehmer, der sich für eine Veranstaltung anmeldet, die Anzahl der Personen für diese Anmeldung selbst zu überlassen. Fügen sie dazu ein neues Textfeld (vorzugsweise mit numerischer Validierung) mit dem Feldnamen `amount` in das Formular ein. Dadurch wird die Standardanzahl überschrieben und die Gesamtzahl der Anmeldungen erhöht sich ebenfalls um diesen Betrag.
 
