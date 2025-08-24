@@ -10,7 +10,7 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 #### Kalender für die Anmeldung einzelner Veranstaltungen über ein einfaches Anmeldeformular. Anzeige von Details bei Klick auf das Event (optional):
 
-[Anleitung zur Umsetzung dieses Beispiels](beispiel1)
+[Anleitung zur Umsetzung dieses Beispiels](beispiel1.md)
 
 <img width="870" height="436" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/6b435dd0-fae3-4262-9b8e-4c7641007c8a" />
 
@@ -26,7 +26,7 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 * Mitglied kann registrierte Kurse im geschützten Mitgliederbereich einsehen und auch hier bestätigen oder stornieren.
 * Administrator kann im Backend de Registrierungen einsehen und bearbeiten
 
-[Anleitung zur Umsetzung dieses Beispiels](beispiel2)
+[Anleitung zur Umsetzung dieses Beispiels](beispiel2.md)
 
 * Mitglieder markieren die gewünschten Kurse und übergeben diese mit "Weiter" an das Buchungsformular
 
