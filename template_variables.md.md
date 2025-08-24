@@ -24,3 +24,7 @@ The following template variables are available in event templates as well as the
 	<li><b>End of cancellation:</b> <?php echo date("m-d-Y H:i", $this->reg_cancelEnd); ?></li>
   </ul>
 ```
+### Frontend Output
+
+<img width="689" height="123" alt="Frontend Output" src="https://github.com/user-attachments/assets/496a6a65-1200-4245-a785-1d662dd39030" />
+
