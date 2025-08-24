@@ -3,15 +3,17 @@
 **Beispiel 1** bildet einen typischen Veranstaltungskalender ab, der registrierbare und nicht registrierbare Veranstaltungen (Events) enthalten kann.
 Bei Klick im Kalender auf ein beliebiges Event werden Details dieses Events angezeigt. Handelt es sich um ein registrierbares Event, erscheint das Registrierungsformular.
 
-**Beschrieben wird:**
+**Navigation:**
 
 * [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
-* [Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator](#) 
-* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional)](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen) 
-* [Anlegen eines Event-Kalenders](#Anlegen-eines-Event-Kalenders)
-* [Anlegen von Events](#Anlegen-von-Events)
+* [Anlegen eines Event-Registrierungsformulars mit dem Contao Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
+* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen) 
+* [Events-Kalender anlegen](#Events-Kalender-anlegen)
+* [Events-Kalender in die Webseite einbinden](#Events-Kalender-in-die-Webseite-einbinden)
+* [Events anlegen](#Events-anlegen)
 * [Events registrierbar machen](#Events-registrierbar-machen)
 * [Anlegen eines Event-Lesers](#Anlegen-eines-Event-Lesers)
+* [Ausgaben im Frontend](#Ausgaben-im-Frontend)
 
 
 
@@ -57,7 +59,7 @@ Erstellen sie im Contao-Formulargenerator ein Registrierungsformular nach ihren 
 
 ### Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional) 
 
-* (nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars)
+* nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars
 
 Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch auch möglich, dem Teilnehmer, der sich für eine Veranstaltung anmeldet, die Anzahl der Personen für diese Anmeldung selbst zu überlassen. Fügen sie dazu ein neues Textfeld (vorzugsweise mit numerischer Validierung) mit dem Feldnamen `amount` in das Formular ein. Dadurch wird die Standardanzahl überschrieben und die Gesamtzahl der Anmeldungen erhöht sich ebenfalls um diesen Betrag.
 
