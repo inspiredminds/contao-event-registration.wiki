@@ -26,7 +26,7 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 * Mitglied kann registrierte Kurse im geschützten Mitgliederbereich einsehen und auch hier bestätigen oder stornieren.
 * Administrator kann im Backend de Registrierungen einsehen und bearbeiten
 
-[Anleitung zur Umsetzung dieses Beispiels](url)
+[Anleitung zur Umsetzung dieses Beispiels](beispiel2)
 
 * Mitglieder markieren die gewünschten Kurse und übergeben diese mit "Weiter" an das Buchungsformular
 
