@@ -11,3 +11,17 @@ The following template variables are available in event templates as well as the
 - `$this->reg_max`: The maximum amount of registrations for this event.
 - `$this->reg_regEnd`: Timestamp after which registration is not possible anymore.
 - `$this->reg_cancelEnd`: Timestamp after which cancellation is not possible anymore.
+
+## Example
+
+```html
+<ul>
+   	<li><b>Location:</b> <?= $this->location ?><?php if ($this->address): ?> (<?= $this->address ?>)<?php endif; ?></li>
+	<li><b>Registrations:</b> <?= $this->registrationCount ?></li>
+        <li>This course will take place with a <b>minimum of <?= $this->reg_min ?></b></li>
+	<li>This course takes place at <b>min. <?= $this->reg_min ?> Anmeldung(en)</b> statt.</li>
+	<li><b>Max. participants:</b> <?= $this->reg_max ?></li>
+	<li><b>End of registration:</b> <?php echo date("d.m.Y H:i", $this->reg_regEnd); ?></li>
+	<li><b>End of cancellation:</b> <?php echo date("d.m.Y H:i", $this->reg_cancelEnd); ?></li>
+  </ul>
+```
