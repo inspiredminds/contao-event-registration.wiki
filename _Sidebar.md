@@ -10,4 +10,5 @@
 - [Installation](installation.md)
   - [Beispiel 1](beispiel1.md)
   - [Beispiel 2](beispiel2.md)
+- [Template Variablen](template_variablen.md)
 
