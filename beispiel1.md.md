@@ -1,5 +1,9 @@
 # Beispiel 1
 
+[Direkt zur Navigation springen](#navigation)
+
+## Screenshots
+
 **Beispiel 1** bildet einen typischen Veranstaltungskalender ab, der registrierbare und nicht registrierbare Veranstaltungen (Events) enthalten kann.
 
 Bei Klick auf ein beliebiges Event werden Details dieses Events angezeigt. 
@@ -14,7 +18,7 @@ Handelt es sich um ein registrierbares Event, erscheint ausserdem noch das Regis
 
 ***
 
-#### Navigation
+### Navigation
 
 * [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
 * [Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
