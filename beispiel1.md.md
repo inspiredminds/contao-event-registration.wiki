@@ -6,7 +6,11 @@ Bei Klick auf ein beliebiges Event werden Details dieses Events angezeigt.
 
 Handelt es sich um ein registrierbares Event, erscheint ausserdem noch das Registrierungsformular.
 
-<img width="879" height="469" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/ad2b3faf-f406-40d7-8a25-50a7591ae083" />
+<img width="870" height="436" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/6b435dd0-fae3-4262-9b8e-4c7641007c8a" />
+
+<img width="870" height="425" alt="Screenshot 2025-08-16 215022" src="https://github.com/user-attachments/assets/10005eef-a303-4c50-80c3-8ca63038c96c" />
+
+<img width="870" height="567" alt="Screenshot 2025-08-16 214718" src="https://github.com/user-attachments/assets/5ca44919-b433-4af0-8767-317696124054" />
 
 ***
 
