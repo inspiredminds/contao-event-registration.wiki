@@ -8,7 +8,7 @@
 
 Bei Klick auf ein beliebiges Event werden Details dieses Events angezeigt. 
 
-Handelt es sich um ein registrierbares Event, erscheint ausserdem noch das Registrierungsformular.
+Handelt es sich um ein registrierbares Event, erscheint ausserdem das Registrierungsformular.
 
 <img width="870" height="436" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/6b435dd0-fae3-4262-9b8e-4c7641007c8a" />
 
@@ -20,18 +20,99 @@ Handelt es sich um ein registrierbares Event, erscheint ausserdem noch das Regis
 
 ### Navigation
 
-* [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
-* [Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
-* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen) 
 * [Events-Kalender anlegen](#Events-Kalender-anlegen)
 * [Events-Kalender in die Webseite einbinden](#Events-Kalender-in-die-Webseite-einbinden)
 * [Events anlegen](#Events-anlegen)
 * [Events registrierbar machen](#Events-registrierbar-machen)
+* [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
+* [Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
+* [Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen](#Feld-für-eine-benutzerdefinierte-Teilnehmerzahl-hinzufügen) 
 * [Anlegen eines Event-Lesers](#Anlegen-eines-Event-Lesers)
 * [Event-Leser in die Startseite einbinden](#Event-Leser-in-die-Startseite-einbinden)
 * [Registrierungsformular in die Webseite einbinden](#Registrierungsformular-in-die-Webseite-einbinden)
 * [Ausgaben im Frontend](#Ausgaben-im-Frontend)
 
+
+***
+
+> [!NOTE]
+> Wie sie einen Events-Kalender und Events in Contao anlegen, ist nicht Hauptbestandteil dieses Wiki. Eine ausführliche Anleitung finden sie im [Contao Handbuch](https://docs.contao.org/manual/de/core-erweiterung/kalender/).
+
+Unsere Beispiel Yogaschule hat einen Events-Kalender mit diversen Events (registrierbar und nicht registrierbaren auf seiner Startseite eingebunden.
+
+***
+
+## Events-Kalender anlegen
+
+<img width="226" height="326" alt="events-calendar" src="https://github.com/user-attachments/assets/ac36703f-211c-4f86-bc5d-95d689b928fe" />
+
+* Klicken sie auf **Events**
+* Dann auf **Neu** (Einen neuen Kalender erstellen)
+* **Titel** "Events (single)"
+* **Weiterleitungsseite:** Wählen sie hier die Seite aus, auf der das Event-Leser-Modul eingebunden sein wird. 
+In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. [Dies geschieht in einem nächsten Schritt](#Event-Leser-anlegen). Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Startseite.
+
+<img width="611" height="216" alt="Titel und Weiterleitung" src="https://github.com/user-attachments/assets/aaf92e7c-3e4e-4b98-9bd4-c0e4580a2916" />
+
+* Der Kalender soll für alle Besucher sichtbar sein. Im Bereich "Zugriffschutz" bleibt die Checkbox "Kalender schützen" leer.
+* Kommentare bleiben deaktiviert (Checkbox leer)
+* **Registrierung**: Die Weiterleitungen für Registrierungsbestätigungen und die Stornierungsbestätigung folgt zu einem späteren Zeitpunkt.
+
+***
+
+## Events-Kalender in die Webseite einbinden
+
+In unserem Beispiel ist der Events-Kalender auf der Startseite eingebunden.
+
+* Wählen sie "Artikel"
+
+<img width="226" height="326" alt="Inhaltselement Artikel" src="https://github.com/user-attachments/assets/6555c537-72fa-4855-8658-2f8f3c8b35a6" />
+
+* Öffnen sie einen Artikel auf der Startseite zur Bearbeitung
+
+<img width="1180" height="394" alt="Artikel bearbeiten" src="https://github.com/user-attachments/assets/f187b3af-a9c9-4179-b372-112865ee5dac" />
+
+* Erstellen sie ein neues Inhaltselement
+
+<img width="890" height="358" alt="Neues Inhaltselement erstellen" src="https://github.com/user-attachments/assets/241f5c38-9b75-4977-a2e7-a34bc73f3847" />
+
+* Als Elementtyp nehmen sie "Modul"
+* Unter "Modul" wählen sie den Events-Calendar aus
+* Speichern (Speichern und schließen)
+
+<img width="790" height="810" alt="Events-Kalender Eigenschaften" src="https://github.com/user-attachments/assets/64b09baf-7b50-4a17-95b1-6dada8be57fd" />
+
+* Auf der Startseite ist nun der Kalender eingebunden
+
+<img width="1186" height="389" alt="Eingebundener Events-Kalender auf der Webseite" src="https://github.com/user-attachments/assets/ed26effa-a001-4268-883f-c572788fd9e4" />
+
+* Ausgabe im Frontend
+
+<img width="989" height="319" alt="Events-Kalender Ausgabe im Frontend" src="https://github.com/user-attachments/assets/d6f8f3a4-ec33-46d4-9d18-66393180215a" />
+
+***
+
+## Events anlegen
+
+Nachdem der Events-Kalender angelegt wurde, können sie diesem Events hinzufügen.
+
+<img width="861" height="528" alt="events" src="https://github.com/user-attachments/assets/e707e0ea-5310-473e-a57d-27d85719ba8a" />
+
+***
+
+## Events registrierbar machen
+
+* In den Eigenschaften eines Events befindet sich der Bereich **"Registrierung"**. 
+* Aktivieren sie hier die Checkbox "Registrierung erlauben".
+* Als Registrierungsformular wählen sie das zuvor erstellte Event-Registrierungsformular.
+* Geben sie die _minimale_ und / oder _maximale Teilnehmeranzahl_ an (beide Angaben sind optional)
+* Fügen sie ein Datum und eine Uhrzeit für das _Ende der Registrierung_ hinzu (optionale Angabe)
+* Fügen sie ein Datum und eine Uhrzeit für das _Ende der Stornierung_ hinzu (optionale Angabe)-
+* Setzen sie den Haken bei _Bestätigung erforderlich_ falls der Teilnehmer eine Benachrichtigung per E-Mail erhalten soll, in der er die Registrierung per Bestätigungslink erst bestätigen muss.
+* Setzen sie den Haken bei _Warteliste aktivieren_ falls der Teilnehmer auf die Warteliste gesetzt werden soll, falls das Event ausgebucht ist (Angabe im Feld _Maximale Anzahl_ ist erreicht).
+* Geben sie die Benachrichtigung für den Teilnehmer an, sobald dieser von der Warteliste auf die reguläre Liste vorrückt.
+
+<img width="868" height="482" alt="registrierung-erlauben" src="https://github.com/user-attachments/assets/dd4e4e90-f249-4528-a81a-04f138c7fc16" />
 
 ***
 
@@ -86,7 +167,9 @@ Erstellen sie im Contao-Formulargenerator ein Registrierungsformular nach ihren 
 
 <img width="679" height="286" alt="formularfelder" src="https://github.com/user-attachments/assets/ebc5f9ab-6a1c-45c1-a0dd-6b88da3ec57f" />
 
-### Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional) 
+***
+
+## Feld für eine benutzerdefinierte Teilnehmerzahl hinzufügen (optional) 
 
 > [!NOTE]
 > nur möglich bei Nutzung eines mit dem Contao-Formulargenerator erstellten Registrierungsformulars
@@ -109,78 +192,6 @@ Standardmäßig wird für jede Anmeldung eine Person angenommen. Es ist jedoch a
 
 ***
 
-## Events-Kalender anlegen
-
-<img width="226" height="326" alt="events-calendar" src="https://github.com/user-attachments/assets/ac36703f-211c-4f86-bc5d-95d689b928fe" />
-
-* Klicken sie auf Events
-* Dann auf "Neu" (Einen neuen Kalender erstellen)
-* Titel "Events (single)"
-* Weiterleitungsseite: Wählen sie hier die Seite aus, auf der das Event-Leser-Modul eingebunden sein wird. 
-Das Event-Leser-Modul zeigt Details zu einem Event an. In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. Dies geschieht nach dem Anlegen des Event-Kalenders. Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Startseite.
-
-<img width="611" height="216" alt="Titel und Weiterleitung" src="https://github.com/user-attachments/assets/aaf92e7c-3e4e-4b98-9bd4-c0e4580a2916" />
-
-* Der Kalender soll für alle Besucher sichtbar sein. Im Bereich "Zugriffschutz" bleibt die Checkbox "Kalender schützen" leer.
-
-* Kommentare bleiben deaktiviert (Checkbox leer)
-
-* **Registrierung**: Die Weiterleitungen für Registrierungsbestätigungen und die Stornierungsbestätigung folgt zu einem späteren Zeitpunkt.
-
-## Events-Kalender in die Webseite einbinden
-
-In unserem Beispiel ist der Events-Kalender auf der Startseite eingebunden.
-
-* Wählen sie "Artikel"
-
-<img width="226" height="326" alt="Inhaltselement Artikel" src="https://github.com/user-attachments/assets/6555c537-72fa-4855-8658-2f8f3c8b35a6" />
-
-* Öffnen sie einen Artikel auf der Startseite zur Bearbeitung
-
-<img width="1180" height="394" alt="Artikel bearbeiten" src="https://github.com/user-attachments/assets/f187b3af-a9c9-4179-b372-112865ee5dac" />
-
-* Erstellen sie ein neues Inhaltselement
-
-<img width="890" height="358" alt="Neues Inhaltselement erstellen" src="https://github.com/user-attachments/assets/241f5c38-9b75-4977-a2e7-a34bc73f3847" />
-
-* Als Elementtyp nehmen sie "Modul"
-* Unter "Modul" wählen sie den Events-Calendar aus
-* Speichern (Speichern und schließen)
-
-<img width="790" height="810" alt="Events-Kalender Eigenschaften" src="https://github.com/user-attachments/assets/64b09baf-7b50-4a17-95b1-6dada8be57fd" />
-
-* Auf der Startseite ist nun der Kalender eingebunden
-
-<img width="1186" height="389" alt="Eingebundener Events-Kalender auf der Webseite" src="https://github.com/user-attachments/assets/ed26effa-a001-4268-883f-c572788fd9e4" />
-
-* Ausgabe im Frontend
-
-<img width="989" height="319" alt="Events-Kalender Ausgabe im Frontend" src="https://github.com/user-attachments/assets/d6f8f3a4-ec33-46d4-9d18-66393180215a" />
-
-
-## Events anlegen
-
-Wie sie Kalender und Events in Contao anlegen, ist nicht Hauptbestandteil dieser Dokumentation. Eine ausführliche Anleitung finden sie im [Contao Handbuch](https://docs.contao.org/manual/de/core-erweiterung/kalender/).
-
-Nachdem der Events-Kalender angelegt wurde, können diesem Events hinzufügen.
-
-<img width="861" height="528" alt="events" src="https://github.com/user-attachments/assets/e707e0ea-5310-473e-a57d-27d85719ba8a" />
-
-
-## Events registrierbar machen
-
-* In den Eigenschaften eines Events befindet sich der Bereich **"Registrierung"**. 
-* Aktivieren sie hier die Checkbox "Registrierung erlauben".
-* Als Registrierungsformular wählen sie das zuvor erstellte Event-Registrierungsformular.
-* Geben sie die _minimale_ und / oder _maximale Teilnehmeranzahl_ an (beide Angaben sind optional)
-* Fügen sie ein Datum und eine Uhrzeit für das _Ende der Registrierung_ hinzu (optionale Angabe)
-* Fügen sie ein Datum und eine Uhrzeit für das _Ende der Stornierung_ hinzu (optionale Angabe)-
-* Setzen sie den Haken bei _Bestätigung erforderlich_ falls der Teilnehmer eine Benachrichtigung per E-Mail erhalten soll, in der er die Registrierung per Bestätigungslink erst bestätigen muss.
-* Setzen sie den Haken bei _Warteliste aktivieren_ falls der Teilnehmer auf die Warteliste gesetzt werden soll, falls das Event ausgebucht ist (Angabe im Feld _Maximale Anzahl_ ist erreicht).
-* Geben sie die Benachrichtigung für den Teilnehmer an, sobald dieser von der Warteliste auf die reguläre Liste vorrückt.
-
-<img width="868" height="482" alt="registrierung-erlauben" src="https://github.com/user-attachments/assets/dd4e4e90-f249-4528-a81a-04f138c7fc16" />
-
 ## Event-Leser anlegen
 
 * Klicken auf "Themes"
@@ -198,6 +209,7 @@ Nachdem der Events-Kalender angelegt wurde, können diesem Events hinzufügen.
 
 <img width="829" height="880" alt="event-leser-eigenschaften" src="https://github.com/user-attachments/assets/27614ad9-896c-4356-a777-1ed01bb67526" />
 
+***
 
 ## Event-Leser in die Startseite einbinden
 
@@ -231,6 +243,8 @@ In unserem Beispiel wird der **Event-Leser** nach dem **Events-Kalender** auf de
 * Bei Klick auf ein Event im Kalender werden die Event-Details unter dem Kalender ausgegeben
 
 <img width="986" height="612" alt="Events-Kalender und Details eines Events" src="https://github.com/user-attachments/assets/0d8877f0-23b8-4258-848f-5d3a32cd082a" />
+
+***
 
 ## Registrierungsformular in die Webseite einbinden
 
