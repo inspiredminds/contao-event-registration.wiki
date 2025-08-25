@@ -44,7 +44,10 @@ Administratoren können die Registrierungen im Backend einsehen und bearbeiten
 #### Navigation
 
 * [Seiten anlegen](#Seiten-anlegen)
+* [Events-Kalender anlegen](#Events-Kalender-anlegen)
+* [Events-Kalender in die Webseite einbinden](#Events-Kalender-in-die-Webseite-einbinden)
 * [Events anlegen](#Events-anlegen)
+* [Events registrierbar machen](#Events-registrierbar-machen)
 * [Registrierungskalender anlegen](#Registrierungskalender-anlegen)
 * [Registrierungsformular anlegen](#Registrierungsformular-anlegen)
 
@@ -60,18 +63,65 @@ Auf der Seite "Start" werden der Kalender, der Event-Leser sowie das Registrieru
 
 ***
 
-## Event-Kalender anlegen
+## Events-Kalender anlegen
 
-* Klicken sie auf Events
-<img width="226" height="326" alt="events-calendar" src="https://github.com/user-attachments/assets/15f0ea09-320b-4ab1-b6fe-8838ff106e9b" />
+> [!NOTE]
+> Wie sie einen Events-Kalender und Events in Contao anlegen, ist nicht Hauptbestandteil dieses Wiki. Eine ausführliche Anleitung finden sie im [Contao Handbuch](https://docs.contao.org/manual/de/core-erweiterung/kalender/).
 
-* Dann auf "Neu" (Einen neuen Kalender erstellen)
-* Titel z.B. "Kurse"
-* **Weiterleitungsseite:** Wählen sie hier die Seite aus, auf der das Event-Leser-Modul eingebunden sein wird. Das Event-Leser-Modul zeigt Details zu einem Event an. In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. Dies geschieht nach dem Anlegen des Event-Kalenders. Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Seite "Start":
-
-<img width="710" height="233" alt="Screenshot 2025-08-24 202013" src="https://github.com/user-attachments/assets/4d51a241-a360-4c26-a606-85c9a05e6df1" />
+Unsere Beispiel Yogaschule hat einen geschützten Mitgliederbereich in dem ein Kurskalender eingebunden ist. Mitglieder können Yogakurse buchen und / oder stornieren.
 
 ***
+
+* Wählen sie unter INHALTE -> **Events**
+
+<img width="226" height="326" alt="events-calendar" src="https://github.com/user-attachments/assets/15f0ea09-320b-4ab1-b6fe-8838ff106e9b" />
+
+* Dann auf **Neu** (Einen neuen Kalender erstellen)
+
+**Kalendereinstellungen:**
+
+<img width="896" height="699" alt="kurse" src="https://github.com/user-attachments/assets/25ce8bb1-4392-4e3e-8f8c-d127b48d0643" />
+
+* Titel z.B. "Kurse"
+* **Weiterleitungsseite:** Wählen sie hier die Seite aus, auf der das _Event-Leser-Modul_ eingebunden sein wird. 
+In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. [Dies geschieht in einem weiteren Schritt](#Event-Leser-anlegen). Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Seite "Start".
+* Der Kalender soll für alle Besucher sichtbar sein. Im Bereich "Zugriffschutz" bleibt die Checkbox "Kalender schützen" leer.
+* Kommentare bleiben deaktiviert (Checkbox leer)
+* **Registrierung**: 
+   * Tragen sie hier die Weiterleitungsseite wo das Modul zur Verarbeitung von **Bestätigungen für Registrierungen** eingebunden ist. Andernfalls wird die Weiterleitungsseite des Kalenders benutzt.
+   * Tragen sie hier die Weiterleitungsseite wo das Modul zur Verarbeitung von **Stornierungen für Registrierungen** eingebunden ist. Andernfalls wird die Weiterleitungsseite des Kalenders benutzt.
+
+In unserem Fall sind das die zu [zu Anfang angelegten Seiten](#Seiten-anlegen) "Buchungsbestätigung" sowie "Stornierungsbestätigung".
+
+***
+
+## Events-Kalender in die Webseite einbinden
+
+In unserem Beispiel ist der Events-Kalender auf der Startseite eingebunden.
+
+* Wählen sie "Artikel"
+
+<img width="226" height="326" alt="Inhaltselement Artikel" src="https://github.com/user-attachments/assets/6555c537-72fa-4855-8658-2f8f3c8b35a6" />
+
+* Öffnen sie einen Artikel auf der Startseite zur Bearbeitung
+
+<img width="1180" height="394" alt="Artikel bearbeiten" src="https://github.com/user-attachments/assets/f187b3af-a9c9-4179-b372-112865ee5dac" />
+
+* Erstellen sie ein neues Inhaltselement
+
+<img width="890" height="358" alt="Neues Inhaltselement erstellen" src="https://github.com/user-attachments/assets/241f5c38-9b75-4977-a2e7-a34bc73f3847" />
+
+* Als Elementtyp nehmen sie "Modul"
+* Unter "Modul" wählen sie den Events-Calendar aus
+* **Speichern** oder **Speichern und schließen**
+
+<img width="790" height="810" alt="Events-Kalender Eigenschaften" src="https://github.com/user-attachments/assets/64b09baf-7b50-4a17-95b1-6dada8be57fd" />
+
+* Auf der Startseite ist nun der Kalender eingebunden
+
+<img width="1186" height="389" alt="Eingebundener Events-Kalender auf der Webseite" src="https://github.com/user-attachments/assets/ed26effa-a001-4268-883f-c572788fd9e4" />
+
+* Ausgabe im Frontend
 
 ## Registrierungskalender anlegen
 
