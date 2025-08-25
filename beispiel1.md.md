@@ -8,9 +8,9 @@ Handelt es sich um ein registrierbares Event, erscheint ausserdem noch das Regis
 
 <img width="879" height="469" alt="Kalender mit registrierbaren und nichtregistrierbaren Events" src="https://github.com/user-attachments/assets/ad2b3faf-f406-40d7-8a25-50a7591ae083" />
 
+***
 
-
-**Navigation:**
+#### Navigation
 
 * [Anlegen eines Event-Registrierungsformulars als Frontend-Modul](#Anlegen-eines-Event-Registrierungsformulars-als-Frontend-Modul)
 * [Anlegen eines Event-Registrierungsformulars mit dem Contao-Formulargenerator](#Anlegen-eines-Event-Registrierungsformulars-mit-dem-Contao-Formulargenerator) 
