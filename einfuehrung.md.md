@@ -2,13 +2,11 @@
 
 In dieser Dokumentation wird am Beispiel einer fiktiven Yogaschule die Registrierung von Veranstaltungen ([Beispiel 1](beispiel1)) sowie die Möglichkeit der Mehrfachregistrierung von Yogakursen für registrierte Mitglieder ([Beispiel 2](beispiel2)) gezeigt.
 
-Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrierbare und nicht registrierbare Events enthält. Desweiteren gibt es einen geschützten Mitgliederbereich, wo registrierte Mitglieder Yogakurse buchen und stornieren können.
-
 ***
 
 ## Beispiel 1
 
-#### Kalender für die Anmeldung einzelner Veranstaltungen über ein einfaches Anmeldeformular. Anzeige von Details bei Klick auf das Event (optional):
+Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrierbare und nicht registrierbare Events enthält. 
 
 [Anleitung zur Umsetzung dieses Beispiels](beispiel1.md)
 
@@ -21,10 +19,13 @@ Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrier
 
 ## Beispiel 2
 
-* Kalender für die Anmeldung an einzelnen oder mehreren Yogakursen für registrierte Mitglieder
-* Mitglied erhält eine EMail mit Bestätigungslink
-* Mitglied kann registrierte Kurse im geschützten Mitgliederbereich einsehen und auch hier bestätigen oder stornieren.
-* Administrator kann im Backend de Registrierungen einsehen und bearbeiten
+Die Website der Yogaschule bietet einen geschützten Mitgliederbereich an, wo registrierte Mitglieder Yogakurse buchen und stornieren können.
+
+Das Mitglied erhält eine EMail mit Bestätigungslink.
+
+Registrierte Kurse können im geschützten Mitgliederbereich eingesehen und auch hier bestätigt oder storniert werden.
+
+Administratoren können im Backend die Registrierungen einsehen und bearbeiten.
 
 [Anleitung zur Umsetzung dieses Beispiels](beispiel2.md)
 
