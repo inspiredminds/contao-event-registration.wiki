@@ -35,20 +35,21 @@ Handelt es sich um ein registrierbares Event, erscheint ausserdem das Registrier
 
 ***
 
+## Events-Kalender anlegen
+
 > [!NOTE]
 > Wie sie einen Events-Kalender und Events in Contao anlegen, ist nicht Hauptbestandteil dieses Wiki. Eine ausführliche Anleitung finden sie im [Contao Handbuch](https://docs.contao.org/manual/de/core-erweiterung/kalender/).
 
-Unsere Beispiel Yogaschule hat einen Events-Kalender mit diversen Events (registrierbar und nicht registrierbaren auf seiner Startseite eingebunden.
+Unsere Beispiel Yogaschule hat einen Events-Kalender mit diversen Events (registrierbar und nicht registrierbaren) auf seiner Startseite eingebunden.
 
 ***
 
-## Events-Kalender anlegen
+* Wählen sie unter INHALTE -> **Events**
 
 <img width="226" height="326" alt="events-calendar" src="https://github.com/user-attachments/assets/ac36703f-211c-4f86-bc5d-95d689b928fe" />
 
-* Klicken sie auf **Events**
 * Dann auf **Neu** (Einen neuen Kalender erstellen)
-* **Titel** "Events (single)"
+* **Titel** z.B. "Events (single)"
 * **Weiterleitungsseite:** Wählen sie hier die Seite aus, auf der das Event-Leser-Modul eingebunden sein wird. 
 In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. [Dies geschieht in einem nächsten Schritt](#Event-Leser-anlegen). Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Startseite.
 
