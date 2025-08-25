@@ -20,6 +20,7 @@ Handelt es sich um ein registrierbares Event, erscheint ausserdem das Registrier
 
 ### Navigation
 
+* [Seiten anlegen](#Seiten-anlegen)
 * [Events-Kalender anlegen](#Events-Kalender-anlegen)
 * [Events-Kalender in die Webseite einbinden](#Events-Kalender-in-die-Webseite-einbinden)
 * [Events anlegen](#Events-anlegen)
@@ -35,6 +36,14 @@ Handelt es sich um ein registrierbares Event, erscheint ausserdem das Registrier
 
 ***
 
+## Seiten anlegen
+
+**Für unser Beispiel benötigen wir folgende Seiten:**
+
+<img width="870" height="152" alt="Seitenstruktur" src="https://github.com/user-attachments/assets/ca79e2b7-bf89-40bc-9007-2ca1383e024a" />
+
+Auf der Seite "Start" werden der Kalender, der Event-Leser sowie das Registrierungsformular eingebunden
+
 ## Events-Kalender anlegen
 
 > [!NOTE]
@@ -49,15 +58,21 @@ Unsere Beispiel Yogaschule hat einen Events-Kalender mit diversen Events (regist
 <img width="226" height="326" alt="events-calendar" src="https://github.com/user-attachments/assets/ac36703f-211c-4f86-bc5d-95d689b928fe" />
 
 * Dann auf **Neu** (Einen neuen Kalender erstellen)
+
+**Kalendereinstellungen:**
+
+<img width="896" height="699" alt="Kalendereinstellungen" src="https://github.com/user-attachments/assets/cfbcad54-3245-40a8-b82a-d3a64c8c63cb" />
+
 * **Titel** z.B. "Events (single)"
-* **Weiterleitungsseite:** Wählen sie hier die Seite aus, auf der das Event-Leser-Modul eingebunden sein wird. 
-In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. [Dies geschieht in einem nächsten Schritt](#Event-Leser-anlegen). Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Startseite.
-
-<img width="611" height="216" alt="Titel und Weiterleitung" src="https://github.com/user-attachments/assets/aaf92e7c-3e4e-4b98-9bd4-c0e4580a2916" />
-
+* **Weiterleitungsseite:** Wählen sie hier die Seite aus, auf der das _Event-Leser-Modul_ eingebunden sein wird. 
+In unserem Beispiel ist das Event-Leser-Modul noch nicht erstellt worden. [Dies geschieht in einem nächsten Schritt](#Event-Leser-anlegen). Das Event-Leser-Modul soll auf der Startseite eingebunden werden. Aus diesem Grund ist hier die Weiterleitungsseite die Seite "Start".
 * Der Kalender soll für alle Besucher sichtbar sein. Im Bereich "Zugriffschutz" bleibt die Checkbox "Kalender schützen" leer.
 * Kommentare bleiben deaktiviert (Checkbox leer)
-* **Registrierung**: Die Weiterleitungen für Registrierungsbestätigungen und die Stornierungsbestätigung folgt zu einem späteren Zeitpunkt.
+* **Registrierung**: 
+   * Tragen sie hier die Weiterleitungsseite wo das Modul zur Verarbeitung von **Bestätigungen für Registrierungen** eingebunden ist. Andernfalls wird die Weiterleitungsseite des Kalenders benutzt.
+   * Tragen sie hier die Weiterleitungsseite wo das Modul zur Verarbeitung von **Stornierungen für Registrierungen** eingebunden ist. Andernfalls wird die Weiterleitungsseite des Kalenders benutzt.
+
+In unserem Fall sind das die zu [zu Anfang angelegten Seiten](#Seiten-anlegen) "Buchungsbestätigung" sowie "Stornierungsbestätigung".
 
 ***
 
