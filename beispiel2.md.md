@@ -1,16 +1,51 @@
 # Beispiel 2
 
-Beispiel 2 bildet einen Registrierungskalender für beispielsweise Yogakurse ab.
+[Direkt zur Navigation springen](#navigation)
 
-Es können einzelne Kurse per Checkbox ausgewählt und dem Registrierungsformular übergeben werden oder umgekehrt, auch wieder aus dem Formular entfernt werden.
+## Screenshots
 
-Nach Versand des Registrierungsformulars, erhält der Teilnehmer eine EMailbenachrichtigung indem ein Bestätigungslink enthalten ist.
-Ob eine Registrierung bestätigt werden muss oder nicht, kann für jedes Event festgelegt werden.
+Mitglieder markieren die gewünschten Kurse und übergeben diese mit "Weiter" an das Registrierungsformular:
+
+<img width="1000" height="650" alt="Registrierungskalender" src="https://github.com/user-attachments/assets/0c5d3884-81fa-455f-9214-708590793ac0" />
+
+<img width="1000" height="723" alt="Screenshot 2025-08-19 180023" src="https://github.com/user-attachments/assets/abb392ed-74a2-4281-831c-50d615c21a6c" />
+
+***
+
+Im Mitgliederbereich werden registrierte Kurse angezeigt:
+
+<img width="1000" height="372" alt="Registrierte Kurse im Mitgliederbereich" src="https://github.com/user-attachments/assets/1b99d731-2414-411d-a4ce-371da719205e" />
+
+***
+
+Das Mitglied erhält eine EMail mit Bestätigungslink:
+
+<img width="882" height="204" alt="EMail mit Bestätigungslink" src="https://github.com/user-attachments/assets/b55c4a63-3fe0-4185-a20f-a09bdd4ce9f1" />
+
+Nachdem Klick auf den Bestätigungslink werden die Kurse registriert. In der Frontendansicht verschwindet der Bestätigen-Button.
+
+<img width="1000" height="368" alt="Registrierte Kurse im Mitgliederbereich nach Bestätigung" src="https://github.com/user-attachments/assets/10007037-7b07-46f6-bb2d-930536323f35" />
+
+
+***
+
+Administratoren können die Registrierungen im Backend einsehen und bearbeiten
+
+<img width="1000" height="658" alt="Screenshot 2025-08-19 181805" src="https://github.com/user-attachments/assets/a14d48d3-34ff-4bb9-aef3-a45abee67c00" />
+
+
+<img width="1000" height="166" alt="Screenshot 2025-08-19 182102" src="https://github.com/user-attachments/assets/cbc887e1-8692-4302-9662-a80ebd908aa2" />
+
+
+<img width="1000" height="470" alt="Screenshot 2025-08-19 184144" src="https://github.com/user-attachments/assets/5a9cf11e-fce1-476b-a16e-ed86fe6a772e" />
+
 
 <img width="875" height="590" alt="Registrierungsformular" src="https://github.com/user-attachments/assets/aa5b706d-735c-49ba-a4aa-4aca55bb407a" />
 
 
 ***
+
+#### Navigation
 
 * [Seiten anlegen](#Seiten-anlegen)
 * [Events anlegen](#Events-anlegen)
