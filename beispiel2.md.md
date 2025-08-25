@@ -39,10 +39,6 @@ Administratoren können die Registrierungen im Backend einsehen und bearbeiten
 
 <img width="1000" height="470" alt="Screenshot 2025-08-19 184144" src="https://github.com/user-attachments/assets/5a9cf11e-fce1-476b-a16e-ed86fe6a772e" />
 
-
-<img width="875" height="590" alt="Registrierungsformular" src="https://github.com/user-attachments/assets/aa5b706d-735c-49ba-a4aa-4aca55bb407a" />
-
-
 ***
 
 #### Navigation
@@ -52,14 +48,17 @@ Administratoren können die Registrierungen im Backend einsehen und bearbeiten
 * [Registrierungskalender anlegen](#Registrierungskalender-anlegen)
 * [Registrierungsformular anlegen](#Registrierungsformular-anlegen)
 
+***
 
 ## Seiten anlegen
 
-**Legen sie folgende Seiten an:**
+**Für unser Beispiel 2 benötigen wir folgende Seiten:**
 
-* Eine Seite für den Registrierungskalender (enthält weiterhin den Event-Leser und das Registrierungsformular)
-* Eine Seite für die Buchungsbestätigung
-* Eine Seite für Stornierungen
+<img width="870" height="152" alt="Seitenstruktur" src="https://github.com/user-attachments/assets/ca79e2b7-bf89-40bc-9007-2ca1383e024a" />
+
+Auf der Seite "Start" werden der Kalender, der Event-Leser sowie das Registrierungsformular eingebunden
+
+***
 
 ## Event-Kalender anlegen
 
@@ -72,7 +71,7 @@ Administratoren können die Registrierungen im Backend einsehen und bearbeiten
 
 <img width="710" height="233" alt="Screenshot 2025-08-24 202013" src="https://github.com/user-attachments/assets/4d51a241-a360-4c26-a606-85c9a05e6df1" />
 
-
+***
 
 ## Registrierungskalender anlegen
 
@@ -91,6 +90,8 @@ Administratoren können die Registrierungen im Backend einsehen und bearbeiten
 
 * "Speichern" oder "Speichern und schließen"
 
+***
+
 ## Registrierungsformular anlegen
 
 * Klicken sie im Bereich "LAYOUT" auf "Themes" und dann auf "Frontend-Module" bearbeiten
@@ -99,9 +100,4 @@ Administratoren können die Registrierungen im Backend einsehen und bearbeiten
 * Vergeben sie eine Überschrift (optional)
 * Bei Modultyp wählen sie "Event-Registrierungsformular"
 * Modul-Template "mod_event_registration_form (Standard)" oder ein von ihnen erstelltes Template
-* Speichern oder Speichern und schließen
-
-## Seiten anlegen
-
-* Seite für den Registrierungskalender und den Eventleser anlegen
-Weiterleitungsseite mit dem Titel "Buchungsbestätigung"
+* **Speichern** oder **Speichern und schließen**
