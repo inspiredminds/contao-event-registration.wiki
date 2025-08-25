@@ -6,58 +6,16 @@ In dieser Dokumentation wird am Beispiel einer fiktiven Yogaschule die Registrie
 
 ## Beispiel 1
 
-Die Yogaschule bietet auf ihrer Website einen Events-Kalender an, der registrierbare und nicht registrierbare Events enthält. 
+Die Yogaschule bietet auf ihrer Website einen Veranstaltungskalender an, der registrierbare und nicht registrierbare Events enthält. 
 
 [Anleitung zur Umsetzung dieses Beispiels](beispiel1.md)
 
-
+***
 
 ## Beispiel 2
 
-Die Website der Yogaschule bietet einen geschützten Mitgliederbereich an, wo registrierte Mitglieder Yogakurse buchen und stornieren können.
-
-Das Mitglied erhält eine EMail mit Bestätigungslink.
-
-Registrierte Kurse können im geschützten Mitgliederbereich eingesehen und auch hier bestätigt oder storniert werden.
-
-Administratoren können im Backend die Registrierungen einsehen und bearbeiten.
+Unsere Yogaschule bietet einen geschützten Mitgliederbereich an, wo registrierte Mitglieder Yogakurse buchen und stornieren können.
 
 [Anleitung zur Umsetzung dieses Beispiels](beispiel2.md)
 
-* Mitglieder markieren die gewünschten Kurse und übergeben diese mit "Weiter" an das Buchungsformular
-
-<img width="1000" height="650" alt="Screenshot 2025-08-19 175949" src="https://github.com/user-attachments/assets/0c5d3884-81fa-455f-9214-708590793ac0" />
-
-<img width="1000" height="723" alt="Screenshot 2025-08-19 180023" src="https://github.com/user-attachments/assets/abb392ed-74a2-4281-831c-50d615c21a6c" />
-
-
-***
-
-* Im Mitgliederbereich werden registrierte Kurse angezeigt
-
-<img width="1000" height="372" alt="Screenshot 2025-08-19 180539" src="https://github.com/user-attachments/assets/1b99d731-2414-411d-a4ce-371da719205e" />
-
-* Bestätigungs-EMail an das Mitglied mit dem Bestätigungslink
-
-<img width="882" height="204" alt="Screenshot 2025-08-19 180857" src="https://github.com/user-attachments/assets/b55c4a63-3fe0-4185-a20f-a09bdd4ce9f1" />
-
-* Nachdem Klick auf den Bestätigungslink werden die Kurse registriert. In der Frontendansicht verschwindet der Bestätigen-Button.
-
-<img width="1000" height="368" alt="Screenshot 2025-08-19 183639" src="https://github.com/user-attachments/assets/10007037-7b07-46f6-bb2d-930536323f35" />
-
-
-
-***
-
-* Im Backend können die Registrierungen eingesehen werden
-
-<img width="1000" height="658" alt="Screenshot 2025-08-19 181805" src="https://github.com/user-attachments/assets/a14d48d3-34ff-4bb9-aef3-a45abee67c00" />
-
-* im Backend kann jede Registrierung nachrtäglich bearbeitet werden
-
-
-<img width="1000" height="166" alt="Screenshot 2025-08-19 182102" src="https://github.com/user-attachments/assets/cbc887e1-8692-4302-9662-a80ebd908aa2" />
-
-
-<img width="1000" height="470" alt="Screenshot 2025-08-19 184144" src="https://github.com/user-attachments/assets/5a9cf11e-fce1-476b-a16e-ed86fe6a772e" />
 
